@@ -62,7 +62,7 @@ export default function PaperReader({ onNavigate }) {
       </div>
 
       {/* Main Grid: Section Nav + Manuscript Reader */}
-      <div className="grid-2" style={{ gridTemplateColumns: '0.7fr 1.3fr' }}>
+      <div className="grid-responsive-2-1">
         {/* Table of Contents */}
         <div className="card">
           <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '0.75rem' }}>

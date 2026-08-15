@@ -97,7 +97,7 @@ export default function CovarianceViewer({ onNavigate }) {
       </div>
 
       {/* Main Grid: Heatmap + Cell Inspector */}
-      <div className="grid-2" style={{ gridTemplateColumns: '1.2fr 0.8fr' }}>
+      <div className="grid-responsive-2-1">
         {/* Heatmap Grid */}
         <div className="card" style={{ overflowX: 'auto' }}>
           <h2 style={{ fontSize: '1.1rem', marginBottom: '1rem', display: 'flex', alignItems: 'center', gap: '0.5rem' }}>

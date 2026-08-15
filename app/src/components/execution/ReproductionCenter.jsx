@@ -189,11 +189,15 @@ export default function ReproductionCenter({ onNavigate }) {
 
         <div style={{
           fontFamily: 'var(--font-mono)',
-          fontSize: '0.82rem',
+          fontSize: '0.8rem',
           color: '#cbd5e1',
           lineHeight: '1.7',
           maxHeight: '380px',
-          overflowY: 'auto'
+          overflowY: 'auto',
+          overflowX: 'auto',
+          WebkitOverflowScrolling: 'touch',
+          whiteSpace: 'pre-wrap',
+          wordBreak: 'break-all'
         }}>
           {filteredLogs.map((l, idx) => (
             <div key={idx} style={{

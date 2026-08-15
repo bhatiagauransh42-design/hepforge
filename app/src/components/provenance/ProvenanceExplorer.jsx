@@ -92,7 +92,7 @@ export default function ProvenanceExplorer({ initialNodeId }) {
       </div>
 
       {/* Main Grid: Graph Node List + Inspector Details */}
-      <div className="grid-2" style={{ gridTemplateColumns: '1.2fr 0.8fr' }}>
+      <div className="grid-responsive-2-1">
         {/* Visual Lineage Timeline List */}
         <div className="card">
           <h2 style={{ fontSize: '1.1rem', marginBottom: '1rem', display: 'flex', alignItems: 'center', gap: '0.5rem' }}>

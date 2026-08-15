@@ -153,50 +153,52 @@ export default function SchemaExplorer({ onNavigate }) {
           </div>
         </div>
 
-        <table className="scientific-table">
-          <thead>
-            <tr>
-              <th onClick={() => handleSort('name')} style={{ cursor: 'pointer' }}>
-                <div style={{ display: 'flex', alignItems: 'center', gap: '0.3rem' }}>
-                  <span>Feature Name</span>
-                  <ArrowUpDown size={12} />
-                </div>
-              </th>
-              <th onClick={() => handleSort('type')} style={{ cursor: 'pointer' }}>Type</th>
-              <th>Unit</th>
-              <th onClick={() => handleSort('role')} style={{ cursor: 'pointer' }}>Role</th>
-              <th onClick={() => handleSort('mean')} style={{ cursor: 'pointer' }}>Mean ± Std</th>
-              <th onClick={() => handleSort('missing')} style={{ cursor: 'pointer' }}>Missing</th>
-              <th>Description</th>
-            </tr>
-          </thead>
-          <tbody>
-            {filteredSchema.map((f) => (
-              <tr key={f.name}>
-                <td style={{ fontWeight: 600, fontFamily: 'var(--font-mono)', color: 'var(--accent-blue)' }}>
-                  {f.name}
-                </td>
-                <td style={{ fontFamily: 'var(--font-mono)', fontSize: '0.8rem' }}>{f.type}</td>
-                <td>{f.unit}</td>
-                <td>
-                  <span className={`badge ${f.role.includes('INPUT') ? 'badge-green' : f.role.includes('TARGET') ? 'badge-purple' : 'badge-orange'}`} style={{ fontSize: '0.65rem' }}>
-                    {f.role}
-                  </span>
-                </td>
-                <td style={{ fontFamily: 'var(--font-mono)', fontSize: '0.8rem' }}>
-                  {f.mean} ± {f.std}
-                </td>
-                <td>{f.missing}%</td>
-                <td style={{ fontSize: '0.85rem', color: 'var(--text-secondary)' }}>
-                  <div>{f.description}</div>
-                  <div style={{ fontSize: '0.75rem', color: 'var(--text-muted)', marginTop: '0.2rem' }}>
-                    Used in: {f.phases}
+        <div className="table-responsive-container">
+          <table className="scientific-table">
+            <thead>
+              <tr>
+                <th onClick={() => handleSort('name')} style={{ cursor: 'pointer' }}>
+                  <div style={{ display: 'flex', alignItems: 'center', gap: '0.3rem' }}>
+                    <span>Feature Name</span>
+                    <ArrowUpDown size={12} />
                   </div>
-                </td>
+                </th>
+                <th onClick={() => handleSort('type')} style={{ cursor: 'pointer' }}>Type</th>
+                <th>Unit</th>
+                <th onClick={() => handleSort('role')} style={{ cursor: 'pointer' }}>Role</th>
+                <th onClick={() => handleSort('mean')} style={{ cursor: 'pointer' }}>Mean ± Std</th>
+                <th onClick={() => handleSort('missing')} style={{ cursor: 'pointer' }}>Missing</th>
+                <th>Description</th>
               </tr>
-            ))}
-          </tbody>
-        </table>
+            </thead>
+            <tbody>
+              {filteredSchema.map((f) => (
+                <tr key={f.name}>
+                  <td style={{ fontWeight: 600, fontFamily: 'var(--font-mono)', color: 'var(--accent-blue)' }}>
+                    {f.name}
+                  </td>
+                  <td style={{ fontFamily: 'var(--font-mono)', fontSize: '0.8rem' }}>{f.type}</td>
+                  <td>{f.unit}</td>
+                  <td>
+                    <span className={`badge ${f.role.includes('INPUT') ? 'badge-green' : f.role.includes('TARGET') ? 'badge-purple' : 'badge-orange'}`} style={{ fontSize: '0.65rem' }}>
+                      {f.role}
+                    </span>
+                  </td>
+                  <td style={{ fontFamily: 'var(--font-mono)', fontSize: '0.8rem' }}>
+                    {f.mean} ± {f.std}
+                  </td>
+                  <td>{f.missing}%</td>
+                  <td style={{ fontSize: '0.85rem', color: 'var(--text-secondary)' }}>
+                    <div>{f.description}</div>
+                    <div style={{ fontSize: '0.75rem', color: 'var(--text-muted)', marginTop: '0.2rem' }}>
+                      Used in: {f.phases}
+                    </div>
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
       </div>
     </div>
   );

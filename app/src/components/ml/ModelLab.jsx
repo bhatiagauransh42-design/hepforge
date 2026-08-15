@@ -139,47 +139,49 @@ export default function ModelLab({ onNavigate }) {
           Progressive measurement of discovery significance and parameter precision across each layer of the HEPForge framework.
         </p>
 
-        <table className="scientific-table">
-          <thead>
-            <tr>
-              <th onClick={() => handleAblationSort('stage')} style={{ cursor: 'pointer' }}>
-                <div style={{ display: 'flex', alignItems: 'center', gap: '0.3rem' }}>
-                  <span>Stage</span>
-                  <ArrowUpDown size={12} />
-                </div>
-              </th>
-              <th>Configuration</th>
-              <th onClick={() => handleAblationSort('z_exp')} style={{ cursor: 'pointer' }}>Expected Z</th>
-              <th onClick={() => handleAblationSort('z_obs')} style={{ cursor: 'pointer' }}>Observed Z</th>
-              <th onClick={() => handleAblationSort('sigma_mu')} style={{ cursor: 'pointer' }}>Precision σ_μ</th>
-              <th>Relative Gain</th>
-              <th>Robust Under Shifts?</th>
-              <th>Data/MC Validated?</th>
-            </tr>
-          </thead>
-          <tbody>
-            {sortedAblation.map((a) => (
-              <tr key={a.stage}>
-                <td style={{ fontWeight: 700, fontFamily: 'var(--font-mono)', color: 'var(--accent-purple)' }}>
-                  {a.stage}
-                </td>
-                <td style={{ fontWeight: 600 }}>{a.name}</td>
-                <td style={{ fontFamily: 'var(--font-mono)', color: '#4ade80', fontWeight: 700 }}>{a.z_exp} σ</td>
-                <td style={{ fontFamily: 'var(--font-mono)', color: '#38bdf8' }}>{a.z_obs} σ</td>
-                <td style={{ fontFamily: 'var(--font-mono)' }}>± {a.sigma_mu}</td>
-                <td>
-                  <span className="badge badge-orange" style={{ fontSize: '0.7rem' }}>{a.gain}</span>
-                </td>
-                <td>
-                  {a.robust ? <span className="badge badge-green">✓ ROBUST</span> : <span className="badge" style={{ color: 'var(--accent-red)' }}>✗ UNSTABLE</span>}
-                </td>
-                <td>
-                  {a.dataValidated ? <span className="badge badge-blue">✓ VALIDATED</span> : <span className="badge" style={{ color: 'var(--text-muted)' }}>UNADAPTED</span>}
-                </td>
+        <div className="table-responsive-container">
+          <table className="scientific-table">
+            <thead>
+              <tr>
+                <th onClick={() => handleAblationSort('stage')} style={{ cursor: 'pointer' }}>
+                  <div style={{ display: 'flex', alignItems: 'center', gap: '0.3rem' }}>
+                    <span>Stage</span>
+                    <ArrowUpDown size={12} />
+                  </div>
+                </th>
+                <th>Configuration</th>
+                <th onClick={() => handleAblationSort('z_exp')} style={{ cursor: 'pointer' }}>Expected Z</th>
+                <th onClick={() => handleAblationSort('z_obs')} style={{ cursor: 'pointer' }}>Observed Z</th>
+                <th onClick={() => handleAblationSort('sigma_mu')} style={{ cursor: 'pointer' }}>Precision σ_μ</th>
+                <th>Relative Gain</th>
+                <th>Robust Under Shifts?</th>
+                <th>Data/MC Validated?</th>
               </tr>
-            ))}
-          </tbody>
-        </table>
+            </thead>
+            <tbody>
+              {sortedAblation.map((a) => (
+                <tr key={a.stage}>
+                  <td style={{ fontWeight: 700, fontFamily: 'var(--font-mono)', color: 'var(--accent-purple)' }}>
+                    {a.stage}
+                  </td>
+                  <td style={{ fontWeight: 600 }}>{a.name}</td>
+                  <td style={{ fontFamily: 'var(--font-mono)', color: '#4ade80', fontWeight: 700 }}>{a.z_exp} σ</td>
+                  <td style={{ fontFamily: 'var(--font-mono)', color: '#38bdf8' }}>{a.z_obs} σ</td>
+                  <td style={{ fontFamily: 'var(--font-mono)' }}>± {a.sigma_mu}</td>
+                  <td>
+                    <span className="badge badge-orange" style={{ fontSize: '0.7rem' }}>{a.gain}</span>
+                  </td>
+                  <td>
+                    {a.robust ? <span className="badge badge-green">✓ ROBUST</span> : <span className="badge" style={{ color: 'var(--accent-red)' }}>✗ UNSTABLE</span>}
+                  </td>
+                  <td>
+                    {a.dataValidated ? <span className="badge badge-blue">✓ VALIDATED</span> : <span className="badge" style={{ color: 'var(--text-muted)' }}>UNADAPTED</span>}
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
       </div>
     </div>
   );

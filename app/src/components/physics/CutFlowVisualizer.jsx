@@ -25,7 +25,7 @@ export default function CutFlowVisualizer() {
       </div>
 
       {/* Main Grid: Cut-Flow Stages List + Detailed Stage Inspector */}
-      <div className="grid-2" style={{ gridTemplateColumns: '1.1fr 0.9fr' }}>
+      <div className="grid-responsive-2-1">
         {/* Progressive Stages Visualizer */}
         <div className="card">
           <h2 style={{ fontSize: '1.1rem', marginBottom: '1rem', display: 'flex', alignItems: 'center', gap: '0.5rem' }}>

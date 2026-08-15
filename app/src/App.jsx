@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import {
   Layers, Activity, ShieldCheck, Database, FileText, BookOpen,
-  BarChart2, CheckCircle2, Search, Sun, Moon, Command, Menu, X, GitCommit, Keyboard
+  BarChart2, CheckCircle2, Search, Sun, Moon, Menu, X, GitCommit, Keyboard
 } from 'lucide-react';
 
 import ErrorBoundary from './components/common/ErrorBoundary';
@@ -58,6 +58,8 @@ export default function App() {
       params.delete('node');
     }
     window.history.pushState({}, '', `${window.location.pathname}?${params.toString()}`);
+    // Scroll to top on navigation on mobile
+    window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 
   const toggleTheme = () => {
@@ -170,23 +172,28 @@ export default function App() {
           style={{
             position: 'fixed',
             inset: 0,
-            background: 'rgba(0, 0, 0, 0.65)',
+            background: 'rgba(0, 0, 0, 0.7)',
+            backdropFilter: 'blur(4px)',
+            WebkitBackdropFilter: 'blur(4px)',
             zIndex: 35
           }}
         />
       )}
 
-      {/* Sidebar Navigation */}
+      {/* Sidebar Navigation Drawer */}
       <aside className={`sidebar ${isMobileSidebarOpen ? 'open' : ''}`}>
         {/* Brand Header */}
         <div style={{
-          padding: '1.25rem 1.5rem',
+          padding: '1.25rem 1.25rem',
           borderBottom: '1px solid var(--border-subtle)',
           display: 'flex',
           alignItems: 'center',
           justifyContent: 'space-between'
         }}>
-          <div style={{ display: 'flex', alignItems: 'center', gap: '0.65rem' }}>
+          <div
+            onClick={() => handleNavigate('observatory')}
+            style={{ display: 'flex', alignItems: 'center', gap: '0.65rem', cursor: 'pointer' }}
+          >
             <div style={{
               width: '32px',
               height: '32px',
@@ -205,21 +212,25 @@ export default function App() {
             </div>
           </div>
 
-          <button onClick={() => setIsMobileSidebarOpen(false)} className="btn btn-outline" style={{ padding: '0.2rem', display: isMobileSidebarOpen ? 'block' : 'none' }}>
+          <button
+            onClick={() => setIsMobileSidebarOpen(false)}
+            className="btn btn-outline"
+            style={{ padding: '0.35rem', minHeight: '36px' }}
+          >
             <X size={18} />
           </button>
         </div>
 
         {/* Navigation Sections List */}
-        <div style={{ flex: 1, overflowY: 'auto', padding: '1rem 0.75rem' }}>
+        <div style={{ flex: 1, overflowY: 'auto', padding: '0.75rem 0.5rem', WebkitOverflowScrolling: 'touch' }}>
           {navItems.map((group, gIdx) => (
-            <div key={gIdx} style={{ marginBottom: '1.25rem' }}>
+            <div key={gIdx} style={{ marginBottom: '1rem' }}>
               <div style={{
                 fontSize: '0.68rem',
                 color: 'var(--text-muted)',
                 fontWeight: 700,
                 letterSpacing: '0.08em',
-                padding: '0 0.75rem 0.4rem 0.75rem'
+                padding: '0 0.75rem 0.35rem 0.75rem'
               }}>
                 {group.section}
               </div>
@@ -233,7 +244,7 @@ export default function App() {
                       display: 'flex',
                       alignItems: 'center',
                       gap: '0.75rem',
-                      padding: '0.6rem 0.75rem',
+                      padding: '0.65rem 0.75rem',
                       borderRadius: 'var(--radius-sm)',
                       cursor: 'pointer',
                       fontSize: '0.85rem',
@@ -241,7 +252,8 @@ export default function App() {
                       color: isActive ? '#ffffff' : 'var(--text-secondary)',
                       background: isActive ? 'var(--bg-tertiary)' : 'transparent',
                       borderLeft: `3px solid ${isActive ? 'var(--accent-green)' : 'transparent'}`,
-                      transition: 'all 0.15s ease'
+                      transition: 'all 0.15s ease',
+                      minHeight: '40px'
                     }}
                     onMouseEnter={(e) => {
                       if (!isActive) {
@@ -269,9 +281,9 @@ export default function App() {
 
         {/* Footer Meta */}
         <div style={{
-          padding: '1rem',
+          padding: '0.85rem 1rem',
           borderTop: '1px solid var(--border-subtle)',
-          fontSize: '0.75rem',
+          fontSize: '0.72rem',
           color: 'var(--text-muted)',
           display: 'flex',
           flexDirection: 'column',
@@ -289,11 +301,11 @@ export default function App() {
       <div className="main-content">
         {/* Sticky Header */}
         <header className="header">
-          <div style={{ display: 'flex', alignItems: 'center', gap: '1rem' }}>
+          <div style={{ display: 'flex', alignItems: 'center', gap: '0.65rem' }}>
             <button
               onClick={() => setIsMobileSidebarOpen(prev => !prev)}
               className="btn btn-outline"
-              style={{ display: 'inline-flex' }}
+              style={{ padding: '0.4rem', minHeight: '36px' }}
               title="Toggle Menu"
             >
               <Menu size={18} />
@@ -308,44 +320,45 @@ export default function App() {
                 border: '1px solid var(--border-subtle)',
                 color: 'var(--text-secondary)',
                 fontSize: '0.8rem',
-                gap: '0.75rem',
-                padding: '0.4rem 0.85rem'
+                gap: '0.5rem',
+                padding: '0.35rem 0.65rem',
+                minHeight: '36px'
               }}
             >
               <Search size={14} />
-              <span>Search workspaces, models, phases...</span>
-              <kbd style={{
+              <span className="header-search-text">Search workspaces...</span>
+              <kbd className="header-kbd" style={{
                 background: 'var(--bg-tertiary)',
-                padding: '0.15rem 0.4rem',
+                padding: '0.1rem 0.35rem',
                 borderRadius: '4px',
-                fontSize: '0.7rem',
+                fontSize: '0.65rem',
                 border: '1px solid var(--border-subtle)'
               }}>Ctrl+K</kbd>
             </button>
           </div>
 
-          <div style={{ display: 'flex', alignItems: 'center', gap: '0.75rem' }}>
+          <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
             <button
               onClick={() => setIsShortcutsOpen(true)}
               className="btn btn-outline"
-              style={{ padding: '0.45rem', borderRadius: '50%' }}
+              style={{ padding: '0.4rem', borderRadius: '50%', minHeight: '36px', width: '36px' }}
               title="Keyboard Shortcuts (?)"
             >
-              <Keyboard size={16} />
+              <Keyboard size={15} />
             </button>
 
-            <span className="badge badge-green">
+            <span className="badge badge-green" style={{ display: 'none', '@media (minWidth: 480px)': { display: 'inline-flex' } }}>
               <CheckCircle2 size={12} />
-              <span>13.91 fb⁻¹ CMS</span>
+              <span>13.91 fb⁻¹</span>
             </span>
 
             <button
               onClick={toggleTheme}
               className="btn btn-outline"
-              style={{ padding: '0.45rem', borderRadius: '50%' }}
+              style={{ padding: '0.4rem', borderRadius: '50%', minHeight: '36px', width: '36px' }}
               title={`Switch to ${theme === 'dark' ? 'Light' : 'Dark'} mode`}
             >
-              {theme === 'dark' ? <Sun size={16} /> : <Moon size={16} />}
+              {theme === 'dark' ? <Sun size={15} /> : <Moon size={15} />}
             </button>
           </div>
         </header>
@@ -357,6 +370,59 @@ export default function App() {
           </ErrorBoundary>
         </main>
       </div>
+
+      {/* Mobile Bottom Navigation Bar */}
+      <nav className="mobile-bottom-nav">
+        <button
+          type="button"
+          onClick={() => handleNavigate('observatory')}
+          className={`mobile-nav-btn ${currentView === 'observatory' ? 'active' : ''}`}
+          aria-label="Navigate to Research Observatory"
+        >
+          <Layers size={18} />
+          <span>Observatory</span>
+        </button>
+
+        <button
+          type="button"
+          onClick={() => handleNavigate('event-display')}
+          className={`mobile-nav-btn ${currentView === 'event-display' ? 'active' : ''}`}
+          aria-label="Navigate to 4-Lepton Event Display"
+        >
+          <Activity size={18} />
+          <span>4ℓ Events</span>
+        </button>
+
+        <button
+          type="button"
+          onClick={() => handleNavigate('likelihood')}
+          className={`mobile-nav-btn ${currentView === 'likelihood' ? 'active' : ''}`}
+          aria-label="Navigate to Likelihood Scanner"
+        >
+          <BarChart2 size={18} />
+          <span>Likelihood</span>
+        </button>
+
+        <button
+          type="button"
+          onClick={() => handleNavigate('provenance')}
+          className={`mobile-nav-btn ${currentView === 'provenance' ? 'active' : ''}`}
+          aria-label="Navigate to Provenance Lineage"
+        >
+          <GitCommit size={18} />
+          <span>Lineage</span>
+        </button>
+
+        <button
+          type="button"
+          onClick={() => setIsMobileSidebarOpen(true)}
+          className="mobile-nav-btn"
+          aria-label="Open Navigation Drawer"
+        >
+          <Menu size={18} />
+          <span>More</span>
+        </button>
+      </nav>
 
       {/* Global Command Palette */}
       <CommandPalette

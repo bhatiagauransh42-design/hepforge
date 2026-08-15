@@ -100,27 +100,18 @@ export default function SlideDeck({ onNavigate }) {
       </div>
 
       {/* Slide Display Card (16:9 Presentation Canvas) */}
-      <div className="card" style={{
-        background: 'linear-gradient(135deg, #0a0e1a, #141c2e)',
-        border: '1px solid var(--border-medium)',
-        boxShadow: 'var(--shadow-lg)',
-        minHeight: '460px',
-        padding: '3rem',
-        display: 'flex',
-        flexDirection: 'column',
-        justifyContent: 'space-between'
-      }}>
+      <div className="card slide-card">
         <div>
-          <div style={{ fontSize: '0.9rem', color: 'var(--accent-blue)', textTransform: 'uppercase', letterSpacing: '0.08em', marginBottom: '0.5rem', fontWeight: 600 }}>
+          <div style={{ fontSize: '0.85rem', color: 'var(--accent-blue)', textTransform: 'uppercase', letterSpacing: '0.08em', marginBottom: '0.5rem', fontWeight: 600 }}>
             {slide.subtitle}
           </div>
-          <h2 style={{ fontSize: '2rem', marginBottom: '2rem', color: '#f8fafc' }}>
+          <h2 className="slide-title" style={{ fontSize: '1.85rem', marginBottom: '1.75rem', color: '#f8fafc' }}>
             {slide.title}
           </h2>
 
-          <div style={{ display: 'flex', flexDirection: 'column', gap: '1.25rem' }}>
+          <div style={{ display: 'flex', flexDirection: 'column', gap: '1rem' }}>
             {slide.bullets.map((bullet, idx) => (
-              <div key={idx} style={{ display: 'flex', alignItems: 'flex-start', gap: '1rem', fontSize: '1.1rem', color: '#cbd5e1', lineHeight: '1.6' }}>
+              <div key={idx} className="slide-bullet" style={{ display: 'flex', alignItems: 'flex-start', gap: '0.85rem', fontSize: '1.05rem', color: '#cbd5e1', lineHeight: '1.6' }}>
                 <div style={{ width: '8px', height: '8px', borderRadius: '50%', background: 'var(--accent-green)', marginTop: '0.5rem', flexShrink: 0, boxShadow: '0 0 8px var(--accent-green)' }} />
                 <span>{bullet}</span>
               </div>
@@ -128,9 +119,9 @@ export default function SlideDeck({ onNavigate }) {
           </div>
         </div>
 
-        <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', borderTop: '1px solid rgba(255, 255, 255, 0.08)', paddingTop: '1rem', marginTop: '2rem', fontSize: '0.8rem', color: 'var(--text-muted)' }}>
+        <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '0.5rem', borderTop: '1px solid rgba(255, 255, 255, 0.08)', paddingTop: '1rem', marginTop: '1.5rem', fontSize: '0.75rem', color: 'var(--text-muted)' }}>
           <span>HEPForge Research Collaboration · DOI: 10.7483/OPENDATA.CMS.JKB8.D634</span>
-          <span>Use <strong>←</strong> / <strong>→</strong> arrow keys to navigate slides ({currentSlideIndex + 1} of {slides.length})</span>
+          <span>Slide {currentSlideIndex + 1} of {slides.length}</span>
         </div>
       </div>
     </div>

@@ -131,37 +131,39 @@ export default function HepDataTable({ onNavigate }) {
           </div>
         </div>
 
-        <table className="scientific-table">
-          <thead>
-            <tr>
-              <th onClick={() => handleSort('observable')} style={{ cursor: 'pointer' }}>
-                <div style={{ display: 'flex', alignItems: 'center', gap: '0.3rem' }}>
-                  <span>Observable / Sub-Channel</span>
-                  <ArrowUpDown size={12} />
-                </div>
-              </th>
-              <th onClick={() => handleSort('signalStrength')} style={{ cursor: 'pointer' }}>Central Value</th>
-              <th>Stat Unc</th>
-              <th>Syst Unc</th>
-              <th>Total Unc</th>
-              <th>Observed Z</th>
-              <th>Expected Z</th>
-            </tr>
-          </thead>
-          <tbody>
-            {filteredData.map((row, i) => (
-              <tr key={i}>
-                <td style={{ fontWeight: 600, color: 'var(--accent-blue)' }}>{row.observable}</td>
-                <td style={{ fontFamily: 'var(--font-mono)', fontWeight: 700, color: '#4ade80' }}>{row.signalStrength}</td>
-                <td style={{ fontFamily: 'var(--font-mono)' }}>{row.statUnc}</td>
-                <td style={{ fontFamily: 'var(--font-mono)' }}>{row.systUnc}</td>
-                <td style={{ fontFamily: 'var(--font-mono)', fontWeight: 600 }}>{row.totalUnc}</td>
-                <td style={{ fontFamily: 'var(--font-mono)', color: '#38bdf8' }}>{row.zObs}</td>
-                <td style={{ fontFamily: 'var(--font-mono)', color: '#c084fc' }}>{row.zExp}</td>
+        <div className="table-responsive-container">
+          <table className="scientific-table">
+            <thead>
+              <tr>
+                <th onClick={() => handleSort('observable')} style={{ cursor: 'pointer' }}>
+                  <div style={{ display: 'flex', alignItems: 'center', gap: '0.3rem' }}>
+                    <span>Observable / Sub-Channel</span>
+                    <ArrowUpDown size={12} />
+                  </div>
+                </th>
+                <th onClick={() => handleSort('signalStrength')} style={{ cursor: 'pointer' }}>Central Value</th>
+                <th>Stat Unc</th>
+                <th>Syst Unc</th>
+                <th>Total Unc</th>
+                <th>Observed Z</th>
+                <th>Expected Z</th>
               </tr>
-            ))}
-          </tbody>
-        </table>
+            </thead>
+            <tbody>
+              {filteredData.map((row, i) => (
+                <tr key={i}>
+                  <td style={{ fontWeight: 600, color: 'var(--accent-blue)' }}>{row.observable}</td>
+                  <td style={{ fontFamily: 'var(--font-mono)', fontWeight: 700, color: '#4ade80' }}>{row.signalStrength}</td>
+                  <td style={{ fontFamily: 'var(--font-mono)' }}>{row.statUnc}</td>
+                  <td style={{ fontFamily: 'var(--font-mono)' }}>{row.systUnc}</td>
+                  <td style={{ fontFamily: 'var(--font-mono)', fontWeight: 600 }}>{row.totalUnc}</td>
+                  <td style={{ fontFamily: 'var(--font-mono)', color: '#38bdf8' }}>{row.zObs}</td>
+                  <td style={{ fontFamily: 'var(--font-mono)', color: '#c084fc' }}>{row.zExp}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
       </div>
     </div>
   );

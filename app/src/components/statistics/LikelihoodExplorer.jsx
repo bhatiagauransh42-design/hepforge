@@ -114,7 +114,7 @@ export default function LikelihoodExplorer({ onNavigate }) {
       </div>
 
       {/* Main Interactive Scanner Grid */}
-      <div className="grid-2" style={{ gridTemplateColumns: '1.1fr 0.9fr' }}>
+      <div className="grid-responsive-1-1">
         {/* Interactive Likelihood Curve & Slider */}
         <div className="card">
           <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '0.75rem' }}>

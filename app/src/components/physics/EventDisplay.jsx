@@ -308,7 +308,7 @@ export default function EventDisplay({ onNavigate }) {
       </div>
 
       {/* Main Grid: Canvas Display + Physics Kinematics Summary */}
-      <div className="grid-2" style={{ gridTemplateColumns: '1.2fr 0.8fr' }}>
+      <div className="grid-responsive-2-1">
         {/* Interactive Detector Canvas */}
         <div className="card" style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', background: '#070a10', position: 'relative' }}>
           <canvas
