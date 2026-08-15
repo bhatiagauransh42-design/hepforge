@@ -1,0 +1,1602 @@
+[
+  {
+    "id": "EVT-CMS-2012-104820",
+    "run": 201192,
+    "lumiBlock": 142,
+    "eventNumber": 894102,
+    "channel": "4mu",
+    "m4l": 124.53,
+    "mZ1": 125.4,
+    "mZ2": 94.92,
+    "pt4l": 10.15,
+    "eta4l": -1.55,
+    "isSignalRegion": true,
+    "target": 1,
+    "s_ML": 0.94,
+    "leptons": [
+      {
+        "id": "l1",
+        "flavor": "mu+",
+        "charge": 1,
+        "pt": 43.74,
+        "eta": 0.012,
+        "phi": 2.774,
+        "iso": 0.054,
+        "sip": 0.03
+      },
+      {
+        "id": "l2",
+        "flavor": "mu-",
+        "charge": -1,
+        "pt": 41.53,
+        "eta": 1.903,
+        "phi": -0.716,
+        "iso": 0.009,
+        "sip": 0.88
+      },
+      {
+        "id": "l3",
+        "flavor": "mu+",
+        "charge": 1,
+        "pt": 10.82,
+        "eta": -1.485,
+        "phi": 2.898,
+        "iso": 0.004,
+        "sip": 2.82
+      },
+      {
+        "id": "l4",
+        "flavor": "mu-",
+        "charge": -1,
+        "pt": 15.07,
+        "eta": 2.56,
+        "phi": 2.547,
+        "iso": 0.051,
+        "sip": 0.86
+      }
+    ],
+    "angles": {
+      "cosThetaStar": -0.132,
+      "phi": 1.252,
+      "cosTheta1": 0.232,
+      "cosTheta2": 0.27,
+      "phi1": 0.285
+    }
+  },
+  {
+    "id": "EVT-CMS-2012-104821",
+    "run": 201244,
+    "lumiBlock": 145,
+    "eventNumber": 894179,
+    "channel": "2e2mu",
+    "m4l": 123.95,
+    "mZ1": 86.69,
+    "mZ2": 27.83,
+    "pt4l": 7.39,
+    "eta4l": -0.33,
+    "isSignalRegion": true,
+    "target": 1,
+    "s_ML": 0.89,
+    "leptons": [
+      {
+        "id": "l1",
+        "flavor": "e+",
+        "charge": 1,
+        "pt": 37.64,
+        "eta": 0.95,
+        "phi": 0.743,
+        "iso": 0.078,
+        "sip": 0.06
+      },
+      {
+        "id": "l2",
+        "flavor": "e-",
+        "charge": -1,
+        "pt": 21.95,
+        "eta": -0.991,
+        "phi": -2.506,
+        "iso": 0.078,
+        "sip": 0.8
+      },
+      {
+        "id": "l3",
+        "flavor": "mu+",
+        "charge": 1,
+        "pt": 11.93,
+        "eta": -0.386,
+        "phi": -2.613,
+        "iso": 0.005,
+        "sip": 0.58
+      },
+      {
+        "id": "l4",
+        "flavor": "mu-",
+        "charge": -1,
+        "pt": 15.05,
+        "eta": 0.496,
+        "phi": 1.263,
+        "iso": 0.034,
+        "sip": 2.19
+      }
+    ],
+    "angles": {
+      "cosThetaStar": 0.9,
+      "phi": 2.986,
+      "cosTheta1": 0.147,
+      "cosTheta2": 0.264,
+      "phi1": 2.818
+    }
+  },
+  {
+    "id": "EVT-CMS-2012-104822",
+    "run": 201192,
+    "lumiBlock": 148,
+    "eventNumber": 894256,
+    "channel": "4e",
+    "m4l": 123.8,
+    "mZ1": 87.36,
+    "mZ2": 34.83,
+    "pt4l": 1.03,
+    "eta4l": 0.11,
+    "isSignalRegion": true,
+    "target": 1,
+    "s_ML": 0.84,
+    "leptons": [
+      {
+        "id": "l1",
+        "flavor": "e+",
+        "charge": 1,
+        "pt": 39.15,
+        "eta": -2.245,
+        "phi": -1.683,
+        "iso": 0.055,
+        "sip": 0.5
+      },
+      {
+        "id": "l2",
+        "flavor": "e-",
+        "charge": -1,
+        "pt": 26.54,
+        "eta": -0.422,
+        "phi": 2.511,
+        "iso": 0.037,
+        "sip": 1.7
+      },
+      {
+        "id": "l3",
+        "flavor": "e+",
+        "charge": 1,
+        "pt": 19.97,
+        "eta": 0.022,
+        "phi": -0.73,
+        "iso": 0.022,
+        "sip": 0.58
+      },
+      {
+        "id": "l4",
+        "flavor": "e-",
+        "charge": -1,
+        "pt": 9.53,
+        "eta": 2.012,
+        "phi": 0.274,
+        "iso": 0.105,
+        "sip": 0.47
+      }
+    ],
+    "angles": {
+      "cosThetaStar": 0.482,
+      "phi": 1.805,
+      "cosTheta1": 0.684,
+      "cosTheta2": -0.72,
+      "phi1": 4.997
+    }
+  },
+  {
+    "id": "EVT-CMS-2012-104823",
+    "run": 201244,
+    "lumiBlock": 151,
+    "eventNumber": 894333,
+    "channel": "4mu",
+    "m4l": 126.64,
+    "mZ1": 127.67,
+    "mZ2": 21.22,
+    "pt4l": 17.93,
+    "eta4l": 0.54,
+    "isSignalRegion": true,
+    "target": 1,
+    "s_ML": 0.94,
+    "leptons": [
+      {
+        "id": "l1",
+        "flavor": "mu+",
+        "charge": 1,
+        "pt": 42.44,
+        "eta": -0.555,
+        "phi": 2.425,
+        "iso": 0.013,
+        "sip": 0.42
+      },
+      {
+        "id": "l2",
+        "flavor": "mu-",
+        "charge": -1,
+        "pt": 37.51,
+        "eta": 1.736,
+        "phi": 0.728,
+        "iso": 0.006,
+        "sip": 1.29
+      },
+      {
+        "id": "l3",
+        "flavor": "mu+",
+        "charge": 1,
+        "pt": 15.42,
+        "eta": 0.236,
+        "phi": -1.678,
+        "iso": 0.004,
+        "sip": 0.07
+      },
+      {
+        "id": "l4",
+        "flavor": "mu-",
+        "charge": -1,
+        "pt": 11.34,
+        "eta": 1.238,
+        "phi": -2.988,
+        "iso": 0.06,
+        "sip": 0.38
+      }
+    ],
+    "angles": {
+      "cosThetaStar": 0.942,
+      "phi": 2.967,
+      "cosTheta1": -0.052,
+      "cosTheta2": 0.724,
+      "phi1": 5.306
+    }
+  },
+  {
+    "id": "EVT-CMS-2012-104824",
+    "run": 201192,
+    "lumiBlock": 154,
+    "eventNumber": 894410,
+    "channel": "2e2mu",
+    "m4l": 125.84,
+    "mZ1": 39.69,
+    "mZ2": 23.2,
+    "pt4l": 1.27,
+    "eta4l": -1.14,
+    "isSignalRegion": true,
+    "target": 1,
+    "s_ML": 0.89,
+    "leptons": [
+      {
+        "id": "l1",
+        "flavor": "e+",
+        "charge": 1,
+        "pt": 75.32,
+        "eta": 0.985,
+        "phi": 0.745,
+        "iso": 0.057,
+        "sip": 1.6
+      },
+      {
+        "id": "l2",
+        "flavor": "e-",
+        "charge": -1,
+        "pt": 25.75,
+        "eta": 0.609,
+        "phi": 1.588,
+        "iso": 0.042,
+        "sip": 1.07
+      },
+      {
+        "id": "l3",
+        "flavor": "mu+",
+        "charge": 1,
+        "pt": 15.55,
+        "eta": 1.28,
+        "phi": -2.145,
+        "iso": 0.016,
+        "sip": 1.9
+      },
+      {
+        "id": "l4",
+        "flavor": "mu-",
+        "charge": -1,
+        "pt": 14.65,
+        "eta": 1.403,
+        "phi": 2.393,
+        "iso": 0.105,
+        "sip": 2.02
+      }
+    ],
+    "angles": {
+      "cosThetaStar": -0.56,
+      "phi": 2.147,
+      "cosTheta1": -0.848,
+      "cosTheta2": 0.702,
+      "phi1": 3.111
+    }
+  },
+  {
+    "id": "EVT-CMS-2012-104825",
+    "run": 201244,
+    "lumiBlock": 157,
+    "eventNumber": 894487,
+    "channel": "4e",
+    "m4l": 128.62,
+    "mZ1": 55.14,
+    "mZ2": 23.52,
+    "pt4l": 18.78,
+    "eta4l": -0.7,
+    "isSignalRegion": true,
+    "target": 1,
+    "s_ML": 0.84,
+    "leptons": [
+      {
+        "id": "l1",
+        "flavor": "e+",
+        "charge": 1,
+        "pt": 58.07,
+        "eta": 0.237,
+        "phi": 0.348,
+        "iso": 0.004,
+        "sip": 2.05
+      },
+      {
+        "id": "l2",
+        "flavor": "e-",
+        "charge": -1,
+        "pt": 46.6,
+        "eta": 0.627,
+        "phi": 1.377,
+        "iso": 0.003,
+        "sip": 0.25
+      },
+      {
+        "id": "l3",
+        "flavor": "e+",
+        "charge": 1,
+        "pt": 14.55,
+        "eta": -0.688,
+        "phi": -1.706,
+        "iso": 0.014,
+        "sip": 3.72
+      },
+      {
+        "id": "l4",
+        "flavor": "e-",
+        "charge": -1,
+        "pt": 17.08,
+        "eta": -0.029,
+        "phi": 3.119,
+        "iso": 0.009,
+        "sip": 0.41
+      }
+    ],
+    "angles": {
+      "cosThetaStar": 0.63,
+      "phi": 0.252,
+      "cosTheta1": 0.79,
+      "cosTheta2": 0.095,
+      "phi1": 5.135
+    }
+  },
+  {
+    "id": "EVT-CMS-2012-104826",
+    "run": 201192,
+    "lumiBlock": 160,
+    "eventNumber": 894564,
+    "channel": "4mu",
+    "m4l": 122.65,
+    "mZ1": 82.28,
+    "mZ2": 54.35,
+    "pt4l": 52.55,
+    "eta4l": 0.33,
+    "isSignalRegion": true,
+    "target": 1,
+    "s_ML": 0.94,
+    "leptons": [
+      {
+        "id": "l1",
+        "flavor": "mu+",
+        "charge": 1,
+        "pt": 37.19,
+        "eta": -0.069,
+        "phi": 3.138,
+        "iso": 0.102,
+        "sip": 1.17
+      },
+      {
+        "id": "l2",
+        "flavor": "mu-",
+        "charge": -1,
+        "pt": 31.2,
+        "eta": 1.96,
+        "phi": -2.839,
+        "iso": 0.042,
+        "sip": 1.13
+      },
+      {
+        "id": "l3",
+        "flavor": "mu+",
+        "charge": 1,
+        "pt": 19.82,
+        "eta": -1.376,
+        "phi": 2.998,
+        "iso": 0.002,
+        "sip": 0.24
+      },
+      {
+        "id": "l4",
+        "flavor": "mu-",
+        "charge": -1,
+        "pt": 19.41,
+        "eta": 0.363,
+        "phi": -0.585,
+        "iso": 0.134,
+        "sip": 1.08
+      }
+    ],
+    "angles": {
+      "cosThetaStar": -0.112,
+      "phi": 2.727,
+      "cosTheta1": -0.646,
+      "cosTheta2": 0.385,
+      "phi1": 5.266
+    }
+  },
+  {
+    "id": "EVT-CMS-2012-104827",
+    "run": 201244,
+    "lumiBlock": 163,
+    "eventNumber": 894641,
+    "channel": "2e2mu",
+    "m4l": 129.45,
+    "mZ1": 116.51,
+    "mZ2": 34.28,
+    "pt4l": 20.03,
+    "eta4l": -0.42,
+    "isSignalRegion": true,
+    "target": 1,
+    "s_ML": 0.89,
+    "leptons": [
+      {
+        "id": "l1",
+        "flavor": "e+",
+        "charge": 1,
+        "pt": 50.44,
+        "eta": 3.096,
+        "phi": -2.603,
+        "iso": 0.22,
+        "sip": 0.56
+      },
+      {
+        "id": "l2",
+        "flavor": "e-",
+        "charge": -1,
+        "pt": 25.54,
+        "eta": 0.683,
+        "phi": 2.477,
+        "iso": 0.007,
+        "sip": 1.26
+      },
+      {
+        "id": "l3",
+        "flavor": "mu+",
+        "charge": 1,
+        "pt": 11.15,
+        "eta": 1.954,
+        "phi": -1.936,
+        "iso": 0.059,
+        "sip": 1.18
+      },
+      {
+        "id": "l4",
+        "flavor": "mu-",
+        "charge": -1,
+        "pt": 10.69,
+        "eta": -0.455,
+        "phi": -1.11,
+        "iso": 0.026,
+        "sip": 4.74
+      }
+    ],
+    "angles": {
+      "cosThetaStar": -0.809,
+      "phi": 0.074,
+      "cosTheta1": 0.284,
+      "cosTheta2": 0.214,
+      "phi1": 3.435
+    }
+  },
+  {
+    "id": "EVT-CMS-2012-104828",
+    "run": 201192,
+    "lumiBlock": 166,
+    "eventNumber": 894718,
+    "channel": "4e",
+    "m4l": 125.69,
+    "mZ1": 75.67,
+    "mZ2": 87.38,
+    "pt4l": 21.47,
+    "eta4l": -1.74,
+    "isSignalRegion": true,
+    "target": 1,
+    "s_ML": 0.84,
+    "leptons": [
+      {
+        "id": "l1",
+        "flavor": "e+",
+        "charge": 1,
+        "pt": 31.72,
+        "eta": 1.119,
+        "phi": 0.503,
+        "iso": 0.025,
+        "sip": 0.97
+      },
+      {
+        "id": "l2",
+        "flavor": "e-",
+        "charge": -1,
+        "pt": 43.82,
+        "eta": -0.662,
+        "phi": 0.386,
+        "iso": 0.027,
+        "sip": 0.44
+      },
+      {
+        "id": "l3",
+        "flavor": "e+",
+        "charge": 1,
+        "pt": 16.0,
+        "eta": 3.07,
+        "phi": 0.381,
+        "iso": 0.059,
+        "sip": 1.58
+      },
+      {
+        "id": "l4",
+        "flavor": "e-",
+        "charge": -1,
+        "pt": 11.79,
+        "eta": -0.677,
+        "phi": 0.65,
+        "iso": 0.0,
+        "sip": 0.1
+      }
+    ],
+    "angles": {
+      "cosThetaStar": -0.702,
+      "phi": 0.96,
+      "cosTheta1": 0.753,
+      "cosTheta2": 0.993,
+      "phi1": 2.314
+    }
+  },
+  {
+    "id": "EVT-CMS-2012-104829",
+    "run": 201244,
+    "lumiBlock": 169,
+    "eventNumber": 894795,
+    "channel": "4mu",
+    "m4l": 126.47,
+    "mZ1": 30.53,
+    "mZ2": 14.98,
+    "pt4l": 29.19,
+    "eta4l": -0.32,
+    "isSignalRegion": true,
+    "target": 1,
+    "s_ML": 0.94,
+    "leptons": [
+      {
+        "id": "l1",
+        "flavor": "mu+",
+        "charge": 1,
+        "pt": 50.8,
+        "eta": -1.281,
+        "phi": -2.122,
+        "iso": 0.004,
+        "sip": 3.42
+      },
+      {
+        "id": "l2",
+        "flavor": "mu-",
+        "charge": -1,
+        "pt": 22.36,
+        "eta": -1.275,
+        "phi": -3.062,
+        "iso": 0.107,
+        "sip": 0.54
+      },
+      {
+        "id": "l3",
+        "flavor": "mu+",
+        "charge": 1,
+        "pt": 20.12,
+        "eta": 0.514,
+        "phi": 0.375,
+        "iso": 0.081,
+        "sip": 4.14
+      },
+      {
+        "id": "l4",
+        "flavor": "mu-",
+        "charge": -1,
+        "pt": 18.22,
+        "eta": -0.225,
+        "phi": 0.172,
+        "iso": 0.035,
+        "sip": 1.1
+      }
+    ],
+    "angles": {
+      "cosThetaStar": 0.967,
+      "phi": 0.442,
+      "cosTheta1": -0.596,
+      "cosTheta2": -0.632,
+      "phi1": 5.617
+    }
+  },
+  {
+    "id": "EVT-CMS-2012-104830",
+    "run": 201192,
+    "lumiBlock": 172,
+    "eventNumber": 894872,
+    "channel": "2e2mu",
+    "m4l": 126.97,
+    "mZ1": 77.79,
+    "mZ2": 33.24,
+    "pt4l": 25.64,
+    "eta4l": 0.72,
+    "isSignalRegion": true,
+    "target": 1,
+    "s_ML": 0.89,
+    "leptons": [
+      {
+        "id": "l1",
+        "flavor": "e+",
+        "charge": 1,
+        "pt": 19.54,
+        "eta": 1.938,
+        "phi": -0.928,
+        "iso": 0.02,
+        "sip": 0.11
+      },
+      {
+        "id": "l2",
+        "flavor": "e-",
+        "charge": -1,
+        "pt": 25.14,
+        "eta": -0.387,
+        "phi": 2.145,
+        "iso": 0.01,
+        "sip": 0.27
+      },
+      {
+        "id": "l3",
+        "flavor": "mu+",
+        "charge": 1,
+        "pt": 24.48,
+        "eta": 1.461,
+        "phi": -0.18,
+        "iso": 0.062,
+        "sip": 0.15
+      },
+      {
+        "id": "l4",
+        "flavor": "mu-",
+        "charge": -1,
+        "pt": 10.92,
+        "eta": 1.826,
+        "phi": 3.01,
+        "iso": 0.087,
+        "sip": 0.43
+      }
+    ],
+    "angles": {
+      "cosThetaStar": 0.082,
+      "phi": 2.231,
+      "cosTheta1": -0.371,
+      "cosTheta2": -0.058,
+      "phi1": 5.162
+    }
+  },
+  {
+    "id": "EVT-CMS-2012-104831",
+    "run": 201244,
+    "lumiBlock": 175,
+    "eventNumber": 894949,
+    "channel": "4e",
+    "m4l": 124.7,
+    "mZ1": 157.14,
+    "mZ2": 4.62,
+    "pt4l": 5.18,
+    "eta4l": 0.51,
+    "isSignalRegion": true,
+    "target": 1,
+    "s_ML": 0.84,
+    "leptons": [
+      {
+        "id": "l1",
+        "flavor": "e+",
+        "charge": 1,
+        "pt": 33.77,
+        "eta": 0.96,
+        "phi": 1.528,
+        "iso": 0.103,
+        "sip": 0.1
+      },
+      {
+        "id": "l2",
+        "flavor": "e-",
+        "charge": -1,
+        "pt": 38.69,
+        "eta": -1.94,
+        "phi": -2.839,
+        "iso": 0.006,
+        "sip": 0.28
+      },
+      {
+        "id": "l3",
+        "flavor": "e+",
+        "charge": 1,
+        "pt": 15.32,
+        "eta": -1.264,
+        "phi": 2.531,
+        "iso": 0.061,
+        "sip": 0.01
+      },
+      {
+        "id": "l4",
+        "flavor": "e-",
+        "charge": -1,
+        "pt": 13.83,
+        "eta": -1.281,
+        "phi": 2.213,
+        "iso": 0.039,
+        "sip": 0.63
+      }
+    ],
+    "angles": {
+      "cosThetaStar": 0.822,
+      "phi": 2.369,
+      "cosTheta1": 0.61,
+      "cosTheta2": -0.964,
+      "phi1": 6.05
+    }
+  },
+  {
+    "id": "EVT-CMS-2012-104832",
+    "run": 201192,
+    "lumiBlock": 178,
+    "eventNumber": 895026,
+    "channel": "4mu",
+    "m4l": 126.8,
+    "mZ1": 30.16,
+    "mZ2": 28.67,
+    "pt4l": 1.23,
+    "eta4l": 0.88,
+    "isSignalRegion": true,
+    "target": 1,
+    "s_ML": 0.94,
+    "leptons": [
+      {
+        "id": "l1",
+        "flavor": "mu+",
+        "charge": 1,
+        "pt": 37.21,
+        "eta": 0.601,
+        "phi": 0.576,
+        "iso": 0.106,
+        "sip": 0.38
+      },
+      {
+        "id": "l2",
+        "flavor": "mu-",
+        "charge": -1,
+        "pt": 22.58,
+        "eta": -0.165,
+        "phi": 1.273,
+        "iso": 0.042,
+        "sip": 0.57
+      },
+      {
+        "id": "l3",
+        "flavor": "mu+",
+        "charge": 1,
+        "pt": 19.19,
+        "eta": 1.143,
+        "phi": -1.65,
+        "iso": 0.036,
+        "sip": 1.49
+      },
+      {
+        "id": "l4",
+        "flavor": "mu-",
+        "charge": -1,
+        "pt": 14.41,
+        "eta": 1.935,
+        "phi": 0.078,
+        "iso": 0.028,
+        "sip": 0.92
+      }
+    ],
+    "angles": {
+      "cosThetaStar": -0.931,
+      "phi": 1.831,
+      "cosTheta1": 0.991,
+      "cosTheta2": 0.711,
+      "phi1": 3.276
+    }
+  },
+  {
+    "id": "EVT-CMS-2012-104833",
+    "run": 201244,
+    "lumiBlock": 181,
+    "eventNumber": 895103,
+    "channel": "2e2mu",
+    "m4l": 127.39,
+    "mZ1": 101.26,
+    "mZ2": 3.93,
+    "pt4l": 12.78,
+    "eta4l": 1.4,
+    "isSignalRegion": true,
+    "target": 1,
+    "s_ML": 0.89,
+    "leptons": [
+      {
+        "id": "l1",
+        "flavor": "e+",
+        "charge": 1,
+        "pt": 42.55,
+        "eta": -0.466,
+        "phi": 1.511,
+        "iso": 0.058,
+        "sip": 0.36
+      },
+      {
+        "id": "l2",
+        "flavor": "e-",
+        "charge": -1,
+        "pt": 35.25,
+        "eta": 1.144,
+        "phi": -2.244,
+        "iso": 0.064,
+        "sip": 0.44
+      },
+      {
+        "id": "l3",
+        "flavor": "mu+",
+        "charge": 1,
+        "pt": 18.97,
+        "eta": 0.616,
+        "phi": 1.592,
+        "iso": 0.059,
+        "sip": 1.63
+      },
+      {
+        "id": "l4",
+        "flavor": "mu-",
+        "charge": -1,
+        "pt": 10.93,
+        "eta": 0.87,
+        "phi": 1.69,
+        "iso": 0.007,
+        "sip": 0.33
+      }
+    ],
+    "angles": {
+      "cosThetaStar": 0.786,
+      "phi": 0.196,
+      "cosTheta1": 0.767,
+      "cosTheta2": -0.103,
+      "phi1": 3.207
+    }
+  },
+  {
+    "id": "EVT-CMS-2012-104834",
+    "run": 201192,
+    "lumiBlock": 184,
+    "eventNumber": 895180,
+    "channel": "4e",
+    "m4l": 121.69,
+    "mZ1": 109.12,
+    "mZ2": 23.33,
+    "pt4l": 1.97,
+    "eta4l": 0.01,
+    "isSignalRegion": true,
+    "target": 1,
+    "s_ML": 0.84,
+    "leptons": [
+      {
+        "id": "l1",
+        "flavor": "e+",
+        "charge": 1,
+        "pt": 57.04,
+        "eta": 0.607,
+        "phi": -3.141,
+        "iso": 0.04,
+        "sip": 0.32
+      },
+      {
+        "id": "l2",
+        "flavor": "e-",
+        "charge": -1,
+        "pt": 36.46,
+        "eta": -0.629,
+        "phi": 0.07,
+        "iso": 0.037,
+        "sip": 0.69
+      },
+      {
+        "id": "l3",
+        "flavor": "e+",
+        "charge": 1,
+        "pt": 13.13,
+        "eta": 0.183,
+        "phi": -2.847,
+        "iso": 0.008,
+        "sip": 0.33
+      },
+      {
+        "id": "l4",
+        "flavor": "e-",
+        "charge": -1,
+        "pt": 12.67,
+        "eta": -0.987,
+        "phi": -1.406,
+        "iso": 0.075,
+        "sip": 0.14
+      }
+    ],
+    "angles": {
+      "cosThetaStar": -0.101,
+      "phi": 1.841,
+      "cosTheta1": 0.25,
+      "cosTheta2": -0.856,
+      "phi1": 4.289
+    }
+  },
+  {
+    "id": "EVT-CMS-2012-104835",
+    "run": 201244,
+    "lumiBlock": 187,
+    "eventNumber": 895257,
+    "channel": "4mu",
+    "m4l": 130.09,
+    "mZ1": 133.4,
+    "mZ2": 35.89,
+    "pt4l": 12.27,
+    "eta4l": 0.18,
+    "isSignalRegion": false,
+    "target": 1,
+    "s_ML": 0.94,
+    "leptons": [
+      {
+        "id": "l1",
+        "flavor": "mu+",
+        "charge": 1,
+        "pt": 40.99,
+        "eta": -1.929,
+        "phi": 2.722,
+        "iso": 0.018,
+        "sip": 1.57
+      },
+      {
+        "id": "l2",
+        "flavor": "mu-",
+        "charge": -1,
+        "pt": 50.03,
+        "eta": 0.199,
+        "phi": -1.912,
+        "iso": 0.003,
+        "sip": 3.26
+      },
+      {
+        "id": "l3",
+        "flavor": "mu+",
+        "charge": 1,
+        "pt": 15.58,
+        "eta": -1.38,
+        "phi": 1.662,
+        "iso": 0.0,
+        "sip": 0.56
+      },
+      {
+        "id": "l4",
+        "flavor": "mu-",
+        "charge": -1,
+        "pt": 13.45,
+        "eta": 0.389,
+        "phi": -2.994,
+        "iso": 0.005,
+        "sip": 0.72
+      }
+    ],
+    "angles": {
+      "cosThetaStar": -0.894,
+      "phi": 2.567,
+      "cosTheta1": 0.65,
+      "cosTheta2": -0.526,
+      "phi1": 2.034
+    }
+  },
+  {
+    "id": "EVT-CMS-2012-104836",
+    "run": 201192,
+    "lumiBlock": 190,
+    "eventNumber": 895334,
+    "channel": "2e2mu",
+    "m4l": 131.42,
+    "mZ1": 130.86,
+    "mZ2": 26.85,
+    "pt4l": 2.1,
+    "eta4l": -0.09,
+    "isSignalRegion": false,
+    "target": 1,
+    "s_ML": 0.89,
+    "leptons": [
+      {
+        "id": "l1",
+        "flavor": "e+",
+        "charge": 1,
+        "pt": 56.88,
+        "eta": 0.63,
+        "phi": 1.904,
+        "iso": 0.123,
+        "sip": 1.13
+      },
+      {
+        "id": "l2",
+        "flavor": "e-",
+        "charge": -1,
+        "pt": 41.42,
+        "eta": -1.383,
+        "phi": -2.986,
+        "iso": 0.006,
+        "sip": 0.68
+      },
+      {
+        "id": "l3",
+        "flavor": "mu+",
+        "charge": 1,
+        "pt": 13.09,
+        "eta": 1.509,
+        "phi": 0.9,
+        "iso": 0.002,
+        "sip": 0.04
+      },
+      {
+        "id": "l4",
+        "flavor": "mu-",
+        "charge": -1,
+        "pt": 15.43,
+        "eta": 1.391,
+        "phi": -1.561,
+        "iso": 0.068,
+        "sip": 0.12
+      }
+    ],
+    "angles": {
+      "cosThetaStar": -0.541,
+      "phi": 2.056,
+      "cosTheta1": -0.168,
+      "cosTheta2": 0.802,
+      "phi1": 2.915
+    }
+  },
+  {
+    "id": "EVT-CMS-2012-104837",
+    "run": 201244,
+    "lumiBlock": 193,
+    "eventNumber": 895411,
+    "channel": "4e",
+    "m4l": 130.48,
+    "mZ1": 123.3,
+    "mZ2": 5.35,
+    "pt4l": 11.8,
+    "eta4l": -0.28,
+    "isSignalRegion": false,
+    "target": 1,
+    "s_ML": 0.84,
+    "leptons": [
+      {
+        "id": "l1",
+        "flavor": "e+",
+        "charge": 1,
+        "pt": 52.39,
+        "eta": -0.782,
+        "phi": 0.018,
+        "iso": 0.076,
+        "sip": 0.29
+      },
+      {
+        "id": "l2",
+        "flavor": "e-",
+        "charge": -1,
+        "pt": 40.93,
+        "eta": 1.375,
+        "phi": 0.603,
+        "iso": 0.055,
+        "sip": 2.94
+      },
+      {
+        "id": "l3",
+        "flavor": "e+",
+        "charge": 1,
+        "pt": 11.35,
+        "eta": -1.202,
+        "phi": -2.303,
+        "iso": 0.039,
+        "sip": 5.63
+      },
+      {
+        "id": "l4",
+        "flavor": "e-",
+        "charge": -1,
+        "pt": 10.38,
+        "eta": -0.811,
+        "phi": -2.601,
+        "iso": 0.044,
+        "sip": 0.18
+      }
+    ],
+    "angles": {
+      "cosThetaStar": 0.25,
+      "phi": 0.182,
+      "cosTheta1": -0.023,
+      "cosTheta2": 0.63,
+      "phi1": 1.969
+    }
+  },
+  {
+    "id": "EVT-CMS-2012-104838",
+    "run": 201192,
+    "lumiBlock": 196,
+    "eventNumber": 895488,
+    "channel": "4mu",
+    "m4l": 132.66,
+    "mZ1": 197.85,
+    "mZ2": 47.84,
+    "pt4l": 39.4,
+    "eta4l": 0.35,
+    "isSignalRegion": false,
+    "target": 1,
+    "s_ML": 0.94,
+    "leptons": [
+      {
+        "id": "l1",
+        "flavor": "mu+",
+        "charge": 1,
+        "pt": 53.06,
+        "eta": 0.974,
+        "phi": 0.054,
+        "iso": 0.007,
+        "sip": 4.43
+      },
+      {
+        "id": "l2",
+        "flavor": "mu-",
+        "charge": -1,
+        "pt": 39.05,
+        "eta": -1.94,
+        "phi": -1.723,
+        "iso": 0.045,
+        "sip": 0.37
+      },
+      {
+        "id": "l3",
+        "flavor": "mu+",
+        "charge": 1,
+        "pt": 19.46,
+        "eta": 0.038,
+        "phi": -1.315,
+        "iso": 0.026,
+        "sip": 0.75
+      },
+      {
+        "id": "l4",
+        "flavor": "mu-",
+        "charge": -1,
+        "pt": 12.13,
+        "eta": -1.991,
+        "phi": 1.618,
+        "iso": 0.003,
+        "sip": 1.7
+      }
+    ],
+    "angles": {
+      "cosThetaStar": 0.241,
+      "phi": 0.565,
+      "cosTheta1": -0.899,
+      "cosTheta2": 0.638,
+      "phi1": 1.867
+    }
+  },
+  {
+    "id": "EVT-CMS-2012-104839",
+    "run": 201244,
+    "lumiBlock": 199,
+    "eventNumber": 895565,
+    "channel": "2e2mu",
+    "m4l": 130.39,
+    "mZ1": 24.29,
+    "mZ2": 30.78,
+    "pt4l": 4.32,
+    "eta4l": -0.31,
+    "isSignalRegion": false,
+    "target": 1,
+    "s_ML": 0.89,
+    "leptons": [
+      {
+        "id": "l1",
+        "flavor": "e+",
+        "charge": 1,
+        "pt": 38.04,
+        "eta": -0.175,
+        "phi": 0.009,
+        "iso": 0.037,
+        "sip": 3.99
+      },
+      {
+        "id": "l2",
+        "flavor": "e-",
+        "charge": -1,
+        "pt": 25.25,
+        "eta": 0.034,
+        "phi": 0.783,
+        "iso": 0.076,
+        "sip": 1.28
+      },
+      {
+        "id": "l3",
+        "flavor": "mu+",
+        "charge": 1,
+        "pt": 21.94,
+        "eta": -0.39,
+        "phi": 0.676,
+        "iso": 0.006,
+        "sip": 0.52
+      },
+      {
+        "id": "l4",
+        "flavor": "mu-",
+        "charge": -1,
+        "pt": 14.93,
+        "eta": 0.186,
+        "phi": 2.527,
+        "iso": 0.015,
+        "sip": 0.54
+      }
+    ],
+    "angles": {
+      "cosThetaStar": 0.24,
+      "phi": 1.441,
+      "cosTheta1": 0.636,
+      "cosTheta2": -0.895,
+      "phi1": 3.19
+    }
+  },
+  {
+    "id": "EVT-CMS-2012-104840",
+    "run": 201192,
+    "lumiBlock": 202,
+    "eventNumber": 895642,
+    "channel": "4e",
+    "m4l": 130.44,
+    "mZ1": 58.15,
+    "mZ2": 20.54,
+    "pt4l": 30.68,
+    "eta4l": 1.31,
+    "isSignalRegion": false,
+    "target": 1,
+    "s_ML": 0.84,
+    "leptons": [
+      {
+        "id": "l1",
+        "flavor": "e+",
+        "charge": 1,
+        "pt": 30.36,
+        "eta": -0.458,
+        "phi": 2.472,
+        "iso": 0.029,
+        "sip": 0.52
+      },
+      {
+        "id": "l2",
+        "flavor": "e-",
+        "charge": -1,
+        "pt": 35.8,
+        "eta": -0.032,
+        "phi": -1.758,
+        "iso": 0.044,
+        "sip": 1.39
+      },
+      {
+        "id": "l3",
+        "flavor": "e+",
+        "charge": 1,
+        "pt": 19.89,
+        "eta": 0.523,
+        "phi": 2.124,
+        "iso": 0.028,
+        "sip": 1.57
+      },
+      {
+        "id": "l4",
+        "flavor": "e-",
+        "charge": -1,
+        "pt": 8.91,
+        "eta": 1.201,
+        "phi": -2.637,
+        "iso": 0.066,
+        "sip": 0.2
+      }
+    ],
+    "angles": {
+      "cosThetaStar": -0.33,
+      "phi": 0.29,
+      "cosTheta1": -0.153,
+      "cosTheta2": -0.402,
+      "phi1": 0.901
+    }
+  },
+  {
+    "id": "EVT-CMS-2012-104841",
+    "run": 201244,
+    "lumiBlock": 205,
+    "eventNumber": 895719,
+    "channel": "4mu",
+    "m4l": 130.23,
+    "mZ1": 40.29,
+    "mZ2": 68.98,
+    "pt4l": 24.99,
+    "eta4l": -1.8,
+    "isSignalRegion": false,
+    "target": 1,
+    "s_ML": 0.94,
+    "leptons": [
+      {
+        "id": "l1",
+        "flavor": "mu+",
+        "charge": 1,
+        "pt": 52.64,
+        "eta": 0.533,
+        "phi": -1.446,
+        "iso": 0.029,
+        "sip": 1.0
+      },
+      {
+        "id": "l2",
+        "flavor": "mu-",
+        "charge": -1,
+        "pt": 44.58,
+        "eta": 0.831,
+        "phi": -2.243,
+        "iso": 0.293,
+        "sip": 1.59
+      },
+      {
+        "id": "l3",
+        "flavor": "mu+",
+        "charge": 1,
+        "pt": 26.39,
+        "eta": 0.626,
+        "phi": -2.679,
+        "iso": 0.003,
+        "sip": 0.72
+      },
+      {
+        "id": "l4",
+        "flavor": "mu-",
+        "charge": -1,
+        "pt": 5.6,
+        "eta": -2.895,
+        "phi": -2.086,
+        "iso": 0.028,
+        "sip": 0.07
+      }
+    ],
+    "angles": {
+      "cosThetaStar": 0.635,
+      "phi": 2.228,
+      "cosTheta1": 0.635,
+      "cosTheta2": -0.967,
+      "phi1": 1.243
+    }
+  },
+  {
+    "id": "EVT-CMS-2012-104842",
+    "run": 201192,
+    "lumiBlock": 208,
+    "eventNumber": 895796,
+    "channel": "2e2mu",
+    "m4l": 130.26,
+    "mZ1": 38.55,
+    "mZ2": 19.43,
+    "pt4l": 21.35,
+    "eta4l": 0.7,
+    "isSignalRegion": false,
+    "target": 1,
+    "s_ML": 0.89,
+    "leptons": [
+      {
+        "id": "l1",
+        "flavor": "e+",
+        "charge": 1,
+        "pt": 58.79,
+        "eta": 0.985,
+        "phi": -1.494,
+        "iso": 0.029,
+        "sip": 1.57
+      },
+      {
+        "id": "l2",
+        "flavor": "e-",
+        "charge": -1,
+        "pt": 42.91,
+        "eta": 0.348,
+        "phi": -1.08,
+        "iso": 0.192,
+        "sip": 0.4
+      },
+      {
+        "id": "l3",
+        "flavor": "mu+",
+        "charge": 1,
+        "pt": 21.0,
+        "eta": -0.252,
+        "phi": -0.803,
+        "iso": 0.016,
+        "sip": 1.09
+      },
+      {
+        "id": "l4",
+        "flavor": "mu-",
+        "charge": -1,
+        "pt": 6.92,
+        "eta": -0.121,
+        "phi": 1.063,
+        "iso": 0.042,
+        "sip": 3.16
+      }
+    ],
+    "angles": {
+      "cosThetaStar": 0.568,
+      "phi": 0.5,
+      "cosTheta1": -0.766,
+      "cosTheta2": -0.131,
+      "phi1": 6.085
+    }
+  },
+  {
+    "id": "EVT-CMS-2012-104843",
+    "run": 201244,
+    "lumiBlock": 211,
+    "eventNumber": 895873,
+    "channel": "4e",
+    "m4l": 130.71,
+    "mZ1": 22.52,
+    "mZ2": 25.08,
+    "pt4l": 46.76,
+    "eta4l": 1.18,
+    "isSignalRegion": false,
+    "target": 1,
+    "s_ML": 0.84,
+    "leptons": [
+      {
+        "id": "l1",
+        "flavor": "e+",
+        "charge": 1,
+        "pt": 47.81,
+        "eta": 0.714,
+        "phi": 1.093,
+        "iso": 0.036,
+        "sip": 2.03
+      },
+      {
+        "id": "l2",
+        "flavor": "e-",
+        "charge": -1,
+        "pt": 22.8,
+        "eta": 0.109,
+        "phi": 0.795,
+        "iso": 0.036,
+        "sip": 0.51
+      },
+      {
+        "id": "l3",
+        "flavor": "e+",
+        "charge": 1,
+        "pt": 19.7,
+        "eta": -0.038,
+        "phi": -1.491,
+        "iso": 0.06,
+        "sip": 0.26
+      },
+      {
+        "id": "l4",
+        "flavor": "e-",
+        "charge": -1,
+        "pt": 10.07,
+        "eta": 0.803,
+        "phi": 0.292,
+        "iso": 0.063,
+        "sip": 1.64
+      }
+    ],
+    "angles": {
+      "cosThetaStar": -0.169,
+      "phi": 2.59,
+      "cosTheta1": 0.684,
+      "cosTheta2": 0.293,
+      "phi1": 4.45
+    }
+  },
+  {
+    "id": "EVT-CMS-2012-104844",
+    "run": 201192,
+    "lumiBlock": 214,
+    "eventNumber": 895950,
+    "channel": "4mu",
+    "m4l": 130.15,
+    "mZ1": 39.99,
+    "mZ2": 25.52,
+    "pt4l": 66.33,
+    "eta4l": 0.2,
+    "isSignalRegion": false,
+    "target": 1,
+    "s_ML": 0.94,
+    "leptons": [
+      {
+        "id": "l1",
+        "flavor": "mu+",
+        "charge": 1,
+        "pt": 44.12,
+        "eta": -0.496,
+        "phi": -1.13,
+        "iso": 0.087,
+        "sip": 0.15
+      },
+      {
+        "id": "l2",
+        "flavor": "mu-",
+        "charge": -1,
+        "pt": 20.15,
+        "eta": 0.376,
+        "phi": -2.171,
+        "iso": 0.086,
+        "sip": 0.19
+      },
+      {
+        "id": "l3",
+        "flavor": "mu+",
+        "charge": 1,
+        "pt": 23.09,
+        "eta": -1.058,
+        "phi": -1.929,
+        "iso": 0.023,
+        "sip": 1.0
+      },
+      {
+        "id": "l4",
+        "flavor": "mu-",
+        "charge": -1,
+        "pt": 17.16,
+        "eta": -1.412,
+        "phi": -0.602,
+        "iso": 0.052,
+        "sip": 1.17
+      }
+    ],
+    "angles": {
+      "cosThetaStar": -0.474,
+      "phi": 2.105,
+      "cosTheta1": 0.312,
+      "cosTheta2": 0.304,
+      "phi1": 0.754
+    }
+  }
+]

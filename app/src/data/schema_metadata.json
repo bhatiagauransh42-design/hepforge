@@ -1,0 +1,175 @@
+{
+  "schema": [
+    {
+      "name": "m_4l",
+      "type": "float64",
+      "unit": "GeV",
+      "role": "METADATA (Blinded)",
+      "description": "Four-lepton invariant mass",
+      "mean": 124.8,
+      "std": 22.4,
+      "missing": 0.0,
+      "phases": "P4-P7, P17"
+    },
+    {
+      "name": "pt_l1",
+      "type": "float64",
+      "unit": "GeV",
+      "role": "INPUT",
+      "description": "Leading lepton transverse momentum",
+      "mean": 42.5,
+      "std": 18.2,
+      "missing": 0.0,
+      "phases": "P8-P17"
+    },
+    {
+      "name": "eta_l1",
+      "type": "float64",
+      "unit": "rad",
+      "role": "INPUT",
+      "description": "Leading lepton pseudorapidity",
+      "mean": 0.02,
+      "std": 1.15,
+      "missing": 0.0,
+      "phases": "P8-P17"
+    },
+    {
+      "name": "phi_l1",
+      "type": "float64",
+      "unit": "rad",
+      "role": "INPUT",
+      "description": "Leading lepton azimuthal angle",
+      "mean": -0.01,
+      "std": 1.81,
+      "missing": 0.0,
+      "phases": "P8-P17"
+    },
+    {
+      "name": "rel_iso_l1",
+      "type": "float64",
+      "unit": "ratio",
+      "role": "INPUT",
+      "description": "Leading lepton relative isolation",
+      "mean": 0.08,
+      "std": 0.06,
+      "missing": 0.0,
+      "phases": "P8-P17"
+    },
+    {
+      "name": "sip3d_l1",
+      "type": "float64",
+      "unit": "sigma",
+      "role": "INPUT",
+      "description": "Leading lepton 3D impact parameter significance",
+      "mean": 1.45,
+      "std": 0.85,
+      "missing": 0.0,
+      "phases": "P8-P17"
+    },
+    {
+      "name": "cos_theta_star",
+      "type": "float64",
+      "unit": "dimensionless",
+      "role": "INPUT",
+      "description": "Production angle in Collins-Soper frame",
+      "mean": 0.01,
+      "std": 0.58,
+      "missing": 0.0,
+      "phases": "P8-P17"
+    },
+    {
+      "name": "phi_angle",
+      "type": "float64",
+      "unit": "rad",
+      "role": "INPUT",
+      "description": "Angle between Z decay planes",
+      "mean": 1.57,
+      "std": 0.9,
+      "missing": 0.0,
+      "phases": "P8-P17"
+    },
+    {
+      "name": "cos_theta_1",
+      "type": "float64",
+      "unit": "dimensionless",
+      "role": "INPUT",
+      "description": "Decay angle in Z1 rest frame",
+      "mean": -0.02,
+      "std": 0.57,
+      "missing": 0.0,
+      "phases": "P8-P17"
+    },
+    {
+      "name": "cos_theta_2",
+      "type": "float64",
+      "unit": "dimensionless",
+      "role": "INPUT",
+      "description": "Decay angle in Z2 rest frame",
+      "mean": 0.01,
+      "std": 0.58,
+      "missing": 0.0,
+      "phases": "P8-P17"
+    },
+    {
+      "name": "phi_1",
+      "type": "float64",
+      "unit": "rad",
+      "role": "INPUT",
+      "description": "Angle between Z1 decay plane and production plane",
+      "mean": 3.14,
+      "std": 1.82,
+      "missing": 0.0,
+      "phases": "P8-P17"
+    },
+    {
+      "name": "pt_4l",
+      "type": "float64",
+      "unit": "GeV",
+      "role": "INPUT",
+      "description": "Transverse momentum of 4-lepton system",
+      "mean": 38.2,
+      "std": 28.5,
+      "missing": 0.0,
+      "phases": "P8-P17"
+    },
+    {
+      "name": "eta_4l",
+      "type": "float64",
+      "unit": "rad",
+      "role": "INPUT",
+      "description": "Pseudorapidity of 4-lepton system",
+      "mean": 0.01,
+      "std": 1.25,
+      "missing": 0.0,
+      "phases": "P8-P17"
+    },
+    {
+      "name": "target",
+      "type": "int64",
+      "unit": "binary",
+      "role": "TARGET",
+      "description": "Truth class label (1=Signal, 0=Background)",
+      "mean": 0.28,
+      "std": 0.45,
+      "missing": 0.0,
+      "phases": "P8-P17"
+    }
+  ],
+  "quality": {
+    "totalEvents": 55000,
+    "missingValues": 0,
+    "infiniteValues": 0,
+    "duplicateEvents": 0,
+    "negativeWeights": 0,
+    "classBalance": {
+      "signal": 15360,
+      "qqbar_zz": 24200,
+      "z_jets": 9840,
+      "ttbar": 5600
+    },
+    "featureDriftScoreMax": 0.0185,
+    "domainClassifierAUC": 0.511,
+    "dataMcClosureRatio": 1.002,
+    "warnings": []
+  }
+}

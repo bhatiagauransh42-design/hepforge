@@ -1,0 +1,100 @@
+{
+  "decisions": [
+    {
+      "id": "DEC-001",
+      "date": "August 2026",
+      "title": "Freeze Integrated Luminosity at 13.91 fb^-1",
+      "motivation": "Full combined 7+8 TeV CMS Run 1 Open Data record.",
+      "status": "APPROVED",
+      "impact": "High",
+      "phase": "P2"
+    },
+    {
+      "id": "DEC-002",
+      "date": "August 2026",
+      "title": "Mandatory Mass Blinding in ML Inputs (D=18)",
+      "motivation": "Prevent artificial delta-peak resonance sculpting in background.",
+      "status": "APPROVED",
+      "impact": "Critical",
+      "phase": "P8"
+    },
+    {
+      "id": "DEC-003",
+      "date": "August 2026",
+      "title": "Reject Unblinded Mass Training",
+      "motivation": "Unblinded features yielded fake p_KS = 0.000 mass peaks.",
+      "status": "REJECTED",
+      "impact": "Critical",
+      "phase": "P8"
+    },
+    {
+      "id": "DEC-004",
+      "date": "August 2026",
+      "title": "Adopt Domain Adversarial Neural Network (DANN)",
+      "motivation": "Eliminates pileup tracking domain shift between MC and collision data.",
+      "status": "APPROVED",
+      "impact": "High",
+      "phase": "P15"
+    },
+    {
+      "id": "DEC-005",
+      "date": "August 2026",
+      "title": "Deploy Continuous 2D Joint Profile Likelihood L(m4l, s_ML)",
+      "motivation": "Extracts maximum shape discrimination without lossy histogram binning.",
+      "status": "APPROVED",
+      "impact": "Critical",
+      "phase": "P13"
+    },
+    {
+      "id": "DEC-006",
+      "date": "August 2026",
+      "title": "Unblind CMS Collision Data at Phase 17",
+      "motivation": "Complete end-to-end methodology frozen and qualified.",
+      "status": "APPROVED",
+      "impact": "Final",
+      "phase": "P17"
+    }
+  ],
+  "assumptions": [
+    {
+      "id": "ASM-001",
+      "statement": "Standard Model lepton universality holds across e and mu channels.",
+      "category": "Physics",
+      "status": "VALIDATED",
+      "evidence": "Tested via separate 4mu vs 4e channel likelihood fits.",
+      "impact": "High"
+    },
+    {
+      "id": "ASM-002",
+      "statement": "Continuous background shape is smoothly invariant across mass sidebands.",
+      "category": "Statistics",
+      "status": "VALIDATED",
+      "evidence": "Sideband Kolmogorov-Smirnov test yields p_KS = 0.890.",
+      "impact": "Critical"
+    },
+    {
+      "id": "ASM-003",
+      "statement": "Background conditional density is invariant across CWoLa mass bins.",
+      "category": "Weak Supervision",
+      "status": "VALIDATED",
+      "evidence": "Tested on pure MC background (AUC = 0.5085).",
+      "impact": "High"
+    },
+    {
+      "id": "ASM-004",
+      "statement": "Wilks and Wald theorems hold for asymptotic profile likelihood test statistic.",
+      "category": "Inference",
+      "status": "VALIDATED",
+      "evidence": "Validated against 10,000 toy pseudo-experiments.",
+      "impact": "High"
+    },
+    {
+      "id": "ASM-005",
+      "statement": "MC simulation accurately models hard scattering matrix elements.",
+      "category": "Simulation",
+      "status": "PARTIALLY VALIDATED",
+      "evidence": "Pileup tracking differences mitigated by DANN.",
+      "impact": "Moderate"
+    }
+  ]
+}

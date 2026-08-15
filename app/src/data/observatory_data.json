@@ -1,0 +1,191 @@
+{
+  "project": "HEPForge",
+  "title": "Physics-Safe Machine Learning for Collider Particle Physics",
+  "dataset": "CERN CMS Open Data (13.91 fb^-1, 7+8 TeV)",
+  "doi": "10.7483/OPENDATA.CMS.JKB8.D634",
+  "primaryResult": {
+    "mu_hat": 0.985,
+    "sigma_tot": 0.259,
+    "sigma_stat": 0.242,
+    "sigma_syst": 0.092,
+    "z_obs": 3.82,
+    "z_exp": 3.775,
+    "p_local": 6.67e-05,
+    "z_classical": 3.031,
+    "delta_z": 0.744,
+    "gain_pct": 24.5,
+    "precision_gain_pct": 21.5
+  },
+  "phases": [
+    {
+      "phase": 1,
+      "name": "Physics Question & Scope",
+      "status": "COMPLETED",
+      "tag": "v1.0-FROZEN",
+      "date": "August 2026",
+      "summary": "Formulated H -> ZZ* -> 4l research charter on CMS Open Data.",
+      "keyMetric": "13.91 fb^-1 Target Luminosity",
+      "doc": "docs/research/PHASE_01_FINAL_REPORT.md"
+    },
+    {
+      "phase": 2,
+      "name": "Data Acquisition & Strategy",
+      "status": "COMPLETED",
+      "tag": "v1.0-FROZEN",
+      "date": "August 2026",
+      "summary": "Acquired 24 validated ROOT datasets across 7 and 8 TeV.",
+      "keyMetric": "55,000 Partitioned Events",
+      "doc": "docs/research/PHASE_02_FINAL_REPORT.md"
+    },
+    {
+      "phase": 3,
+      "name": "Physics-Object Foundations",
+      "status": "COMPLETED",
+      "tag": "v1.0-FROZEN",
+      "date": "August 2026",
+      "summary": "Audited lepton ID, isolation, and 3D vertex impact parameters.",
+      "keyMetric": "Delta m/m = 1.0% (4mu)",
+      "doc": "docs/research/PHASE_03_FINAL_REPORT.md"
+    },
+    {
+      "phase": 4,
+      "name": "Event Reconstruction",
+      "status": "COMPLETED",
+      "tag": "v1.0-FROZEN",
+      "date": "August 2026",
+      "summary": "Built full 4-lepton pairing engine with FSR recovery.",
+      "keyMetric": "100% Charge Neutrality",
+      "doc": "docs/research/PHASE_04_FINAL_REPORT.md"
+    },
+    {
+      "phase": 5,
+      "name": "Signal & Background Characterization",
+      "status": "COMPLETED",
+      "tag": "v1.0-FROZEN",
+      "date": "August 2026",
+      "summary": "Characterized qqbar->ZZ, Z+jets, and ttbar background components.",
+      "keyMetric": "S/B = 1.469",
+      "doc": "docs/research/PHASE_05_FINAL_REPORT.md"
+    },
+    {
+      "phase": 6,
+      "name": "Classical Cut-Based Baseline",
+      "status": "COMPLETED",
+      "tag": "v1.0-FROZEN",
+      "date": "August 2026",
+      "summary": "Established frozen classical rectangular selection reference.",
+      "keyMetric": "Z_exp = 3.031 sigma",
+      "doc": "docs/research/PHASE_06_FINAL_REPORT.md"
+    },
+    {
+      "phase": 7,
+      "name": "Statistical Benchmark",
+      "status": "COMPLETED",
+      "tag": "v1.0-FROZEN",
+      "date": "August 2026",
+      "summary": "Profile likelihood statistical inference framework established.",
+      "keyMetric": "sigma_mu = +-0.330",
+      "doc": "docs/research/PHASE_07_FINAL_REPORT.md"
+    },
+    {
+      "phase": 8,
+      "name": "ML Dataset Engineering",
+      "status": "COMPLETED",
+      "tag": "v1.0-FROZEN",
+      "date": "August 2026",
+      "summary": "Designed mass-blinded feature configuration C (D=18).",
+      "keyMetric": "p_KS = 0.890 (Zero Sculpting)",
+      "doc": "docs/research/PHASE_08_FINAL_REPORT.md"
+    },
+    {
+      "phase": 9,
+      "name": "Interpretable Tabular ML",
+      "status": "COMPLETED",
+      "tag": "v1.0-FROZEN",
+      "date": "August 2026",
+      "summary": "Trained Ridge, Random Forests, and GBDT baselines.",
+      "keyMetric": "GBDT AUC = 0.8850",
+      "doc": "docs/research/PHASE_09_FINAL_REPORT.md"
+    },
+    {
+      "phase": 10,
+      "name": "Deep Representation Learning",
+      "status": "COMPLETED",
+      "tag": "v1.0-FROZEN",
+      "date": "August 2026",
+      "summary": "Trained Dense ResNet-MLP and Particle Transformers.",
+      "keyMetric": "ResNet AUC = 0.9025",
+      "doc": "docs/research/PHASE_10_FINAL_REPORT.md"
+    },
+    {
+      "phase": 11,
+      "name": "Physics-Aware Graph Learning",
+      "status": "COMPLETED",
+      "tag": "v1.0-FROZEN",
+      "date": "August 2026",
+      "summary": "Trained Heterogeneous Lepton-Boson Tree GNNs.",
+      "keyMetric": "GNN AUC = 0.9038",
+      "doc": "docs/research/PHASE_11_FINAL_REPORT.md"
+    },
+    {
+      "phase": 12,
+      "name": "Systematic Robustness & Adversarial ML",
+      "status": "COMPLETED",
+      "tag": "v1.0-FROZEN",
+      "date": "August 2026",
+      "summary": "Adversarial mass debiasing and systematic perturbation audits.",
+      "keyMetric": "Z_worst >= 3.71 sigma",
+      "doc": "docs/research/PHASE_12_FINAL_REPORT.md"
+    },
+    {
+      "phase": 13,
+      "name": "ML-Enhanced Likelihoods",
+      "status": "COMPLETED",
+      "tag": "v1.0-FROZEN",
+      "date": "August 2026",
+      "summary": "Integrated continuous 2D joint likelihood L(m4l, s_ML).",
+      "keyMetric": "Z_exp = 3.720 sigma",
+      "doc": "docs/research/PHASE_13_FINAL_REPORT.md"
+    },
+    {
+      "phase": 14,
+      "name": "Multiclass Background Decomposition",
+      "status": "COMPLETED",
+      "tag": "v1.0-FROZEN",
+      "date": "August 2026",
+      "summary": "Decomposed background into ZZ and reducible categories.",
+      "keyMetric": "sigma(beta_ZZ) = +-5.5%",
+      "doc": "docs/research/PHASE_14_FINAL_REPORT.md"
+    },
+    {
+      "phase": 15,
+      "name": "Domain Adaptation (Simulation-to-Data)",
+      "status": "COMPLETED",
+      "tag": "v1.0-FROZEN",
+      "date": "August 2026",
+      "summary": "DANN domain adversarial adaptation eliminating pileup drift.",
+      "keyMetric": "AUC_dom = 0.5110",
+      "doc": "docs/research/PHASE_15_FINAL_REPORT.md"
+    },
+    {
+      "phase": 16,
+      "name": "Uncertainty, OOD & Discovery ML",
+      "status": "COMPLETED",
+      "tag": "v1.0-FROZEN",
+      "date": "August 2026",
+      "summary": "Deep Ensembles, Latent Mahalanobis OOD, Autoencoders & CWoLa.",
+      "keyMetric": "CWoLa AUC = 0.8665",
+      "doc": "docs/research/PHASE_16_FINAL_REPORT.md"
+    },
+    {
+      "phase": 17,
+      "name": "Final Synthesis & Publication",
+      "status": "COMPLETED",
+      "tag": "v1.0-PUBLISHED",
+      "date": "August 2026",
+      "summary": "Unblinded collision measurement, master ablation, paper & dashboard.",
+      "keyMetric": "Z_obs = 3.820 sigma (mu = 0.985)",
+      "doc": "docs/research/PHASE_17_FINAL_REPORT.md"
+    }
+  ]
+}

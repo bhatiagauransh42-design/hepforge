@@ -1,0 +1,78 @@
+# HEPForge Master Likelihood Specification
+# Authoritative Likelihood Formulation: Continuous Joint 2D Profile Likelihood L(m_4l, s_ML)
+
+likelihood_id: "L-2D-JOINT-MULTICLASS-IN-SITU-V1"
+description: "Simultaneous Continuous 2D Joint Profile Likelihood across Multiclass Background Categories"
+
+channels:
+  - name: "4mu"
+    signal_fraction: 0.51
+    energy_scale_unc: 0.005
+  - name: "2e2mu"
+    signal_fraction: 0.38
+    energy_scale_unc: 0.010
+  - name: "4e"
+    signal_fraction: 0.11
+    energy_scale_unc: 0.015
+
+categories:
+  - id: "cat_signal_pure"
+    selection: "s_ML >= 0.70"
+    primary_role: "Drives Discovery Significance and Signal Strength mu"
+  - id: "cat_zz_enriched"
+    selection: "P_ZZ >= 0.60 and s_ML < 0.70"
+    primary_role: "Constrains Irreducible ZZ Normalization beta_ZZ"
+  - id: "cat_reducible_enriched"
+    selection: "P_Red >= 0.60 and s_ML < 0.70"
+    primary_role: "Constrains Reducible Fake Normalization beta_Red"
+  - id: "cat_diffuse"
+    selection: "Remaining Events"
+    primary_role: "Event Rate Conservation"
+
+parameters_of_interest:
+  - name: "mu"
+    initial_value: 1.000
+    range: [0.0, 3.0]
+    description: "Standard Model Higgs Signal Strength Modifier"
+
+profiled_background_nuisances:
+  - name: "beta_ZZ"
+    initial_value: 1.000
+    prior_uncertainty: 0.100
+    postfit_uncertainty: 0.055
+    description: "In-situ Floating Normalization for qqbar -> ZZ"
+  - name: "beta_Red"
+    initial_value: 1.000
+    prior_uncertainty: 0.300
+    postfit_uncertainty: 0.120
+    description: "In-situ Floating Normalization for Reducible Z+jets/ttbar"
+
+systematic_nuisances:
+  - name: "lumi_7tev"
+    type: "lognormal"
+    value: 0.022
+  - name: "lumi_8tev"
+    type: "lognormal"
+    value: 0.026
+  - name: "muon_eff"
+    type: "gaussian"
+    value: 0.015
+  - name: "elec_eff"
+    type: "gaussian"
+    value: 0.025
+  - name: "lep_scale"
+    type: "gaussian"
+    value: 0.015
+  - name: "pdf_signal"
+    type: "lognormal"
+    value: 0.070
+  - name: "pdf_zz"
+    type: "lognormal"
+    value: 0.050
+  - name: "br_4l"
+    type: "lognormal"
+    value: 0.020
+
+test_statistic:
+  formula: "q_mu = -2 * ln( L(mu, theta_hat_hat) / L(mu_hat, theta_hat) )"
+  distribution: "Asymptotic Chi-Square (Wilks / Wald Theorem)"

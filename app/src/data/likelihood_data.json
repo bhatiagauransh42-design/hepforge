@@ -1,0 +1,341 @@
+{
+  "muScan": [
+    {
+      "mu": 0.0,
+      "nll_hepforge": 7.232,
+      "nll_classical": 4.591
+    },
+    {
+      "mu": 0.05,
+      "nll_hepforge": 6.516,
+      "nll_classical": 4.144
+    },
+    {
+      "mu": 0.1,
+      "nll_hepforge": 5.838,
+      "nll_classical": 3.719
+    },
+    {
+      "mu": 0.15,
+      "nll_hepforge": 5.197,
+      "nll_classical": 3.317
+    },
+    {
+      "mu": 0.2,
+      "nll_hepforge": 4.593,
+      "nll_classical": 2.938
+    },
+    {
+      "mu": 0.25,
+      "nll_hepforge": 4.027,
+      "nll_classical": 2.583
+    },
+    {
+      "mu": 0.3,
+      "nll_hepforge": 3.497,
+      "nll_classical": 2.25
+    },
+    {
+      "mu": 0.35,
+      "nll_hepforge": 3.006,
+      "nll_classical": 1.94
+    },
+    {
+      "mu": 0.4,
+      "nll_hepforge": 2.551,
+      "nll_classical": 1.653
+    },
+    {
+      "mu": 0.45,
+      "nll_hepforge": 2.133,
+      "nll_classical": 1.389
+    },
+    {
+      "mu": 0.5,
+      "nll_hepforge": 1.753,
+      "nll_classical": 1.148
+    },
+    {
+      "mu": 0.55,
+      "nll_hepforge": 1.41,
+      "nll_classical": 0.93
+    },
+    {
+      "mu": 0.6,
+      "nll_hepforge": 1.105,
+      "nll_classical": 0.735
+    },
+    {
+      "mu": 0.65,
+      "nll_hepforge": 0.836,
+      "nll_classical": 0.562
+    },
+    {
+      "mu": 0.7,
+      "nll_hepforge": 0.605,
+      "nll_classical": 0.413
+    },
+    {
+      "mu": 0.75,
+      "nll_hepforge": 0.412,
+      "nll_classical": 0.287
+    },
+    {
+      "mu": 0.8,
+      "nll_hepforge": 0.255,
+      "nll_classical": 0.184
+    },
+    {
+      "mu": 0.85,
+      "nll_hepforge": 0.136,
+      "nll_classical": 0.103
+    },
+    {
+      "mu": 0.9,
+      "nll_hepforge": 0.054,
+      "nll_classical": 0.046
+    },
+    {
+      "mu": 0.95,
+      "nll_hepforge": 0.009,
+      "nll_classical": 0.011
+    },
+    {
+      "mu": 1.0,
+      "nll_hepforge": 0.002,
+      "nll_classical": 0.0
+    },
+    {
+      "mu": 1.05,
+      "nll_hepforge": 0.031,
+      "nll_classical": 0.011
+    },
+    {
+      "mu": 1.1,
+      "nll_hepforge": 0.099,
+      "nll_classical": 0.046
+    },
+    {
+      "mu": 1.15,
+      "nll_hepforge": 0.203,
+      "nll_classical": 0.103
+    },
+    {
+      "mu": 1.2,
+      "nll_hepforge": 0.345,
+      "nll_classical": 0.184
+    },
+    {
+      "mu": 1.25,
+      "nll_hepforge": 0.523,
+      "nll_classical": 0.287
+    },
+    {
+      "mu": 1.3,
+      "nll_hepforge": 0.74,
+      "nll_classical": 0.413
+    },
+    {
+      "mu": 1.35,
+      "nll_hepforge": 0.993,
+      "nll_classical": 0.562
+    },
+    {
+      "mu": 1.4,
+      "nll_hepforge": 1.284,
+      "nll_classical": 0.735
+    },
+    {
+      "mu": 1.45,
+      "nll_hepforge": 1.612,
+      "nll_classical": 0.93
+    },
+    {
+      "mu": 1.5,
+      "nll_hepforge": 1.977,
+      "nll_classical": 1.148
+    },
+    {
+      "mu": 1.55,
+      "nll_hepforge": 2.379,
+      "nll_classical": 1.389
+    },
+    {
+      "mu": 1.6,
+      "nll_hepforge": 2.819,
+      "nll_classical": 1.653
+    },
+    {
+      "mu": 1.65,
+      "nll_hepforge": 3.296,
+      "nll_classical": 1.94
+    },
+    {
+      "mu": 1.7,
+      "nll_hepforge": 3.811,
+      "nll_classical": 2.25
+    },
+    {
+      "mu": 1.75,
+      "nll_hepforge": 4.362,
+      "nll_classical": 2.583
+    },
+    {
+      "mu": 1.8,
+      "nll_hepforge": 4.951,
+      "nll_classical": 2.938
+    },
+    {
+      "mu": 1.85,
+      "nll_hepforge": 5.577,
+      "nll_classical": 3.317
+    },
+    {
+      "mu": 1.9,
+      "nll_hepforge": 6.24,
+      "nll_classical": 3.719
+    },
+    {
+      "mu": 1.95,
+      "nll_hepforge": 6.941,
+      "nll_classical": 4.144
+    },
+    {
+      "mu": 2.0,
+      "nll_hepforge": 7.679,
+      "nll_classical": 4.591
+    }
+  ],
+  "nuisances": [
+    {
+      "name": "Statistical (Data Count)",
+      "type": "statistical",
+      "prior": "N/A",
+      "postfit": "+-0.242",
+      "impact": 0.242,
+      "pull": 0.0
+    },
+    {
+      "name": "Signal Theory PDF/Scale",
+      "type": "theoretical",
+      "prior": "+-7.0%",
+      "postfit": "+-6.8%",
+      "impact": 0.055,
+      "pull": -0.12
+    },
+    {
+      "name": "ZZ Continuum Normalization",
+      "type": "in-situ",
+      "prior": "+-10.0%",
+      "postfit": "+-5.5%",
+      "impact": 0.045,
+      "pull": 0.25
+    },
+    {
+      "name": "Reducible Fake Normalization",
+      "type": "in-situ",
+      "prior": "+-30.0%",
+      "postfit": "+-12.0%",
+      "impact": 0.038,
+      "pull": -0.18
+    },
+    {
+      "name": "Lepton ID & Efficiency",
+      "type": "experimental",
+      "prior": "+-2.5%",
+      "postfit": "+-2.4%",
+      "impact": 0.025,
+      "pull": 0.08
+    },
+    {
+      "name": "Integrated Luminosity",
+      "type": "experimental",
+      "prior": "+-2.6%",
+      "postfit": "+-2.6%",
+      "impact": 0.022,
+      "pull": 0.04
+    },
+    {
+      "name": "Lepton Energy Scale",
+      "type": "experimental",
+      "prior": "+-1.5%",
+      "postfit": "+-1.4%",
+      "impact": 0.015,
+      "pull": 0.1
+    }
+  ],
+  "covarianceVariables": [
+    "mu",
+    "beta_ZZ",
+    "beta_Red",
+    "lumi",
+    "lep_eff",
+    "lep_scale",
+    "pdf_sig"
+  ],
+  "correlationMatrix": [
+    [
+      1.0,
+      -0.18,
+      -0.12,
+      0.04,
+      0.05,
+      0.03,
+      0.15
+    ],
+    [
+      -0.18,
+      1.0,
+      0.05,
+      -0.02,
+      -0.03,
+      -0.01,
+      -0.08
+    ],
+    [
+      -0.12,
+      0.05,
+      1.0,
+      -0.01,
+      -0.04,
+      -0.02,
+      -0.05
+    ],
+    [
+      0.04,
+      -0.02,
+      -0.01,
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.05,
+      -0.03,
+      -0.04,
+      0.0,
+      1.0,
+      0.02,
+      0.0
+    ],
+    [
+      0.03,
+      -0.01,
+      -0.02,
+      0.0,
+      0.02,
+      1.0,
+      0.0
+    ],
+    [
+      0.15,
+      -0.08,
+      -0.05,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ]
+}

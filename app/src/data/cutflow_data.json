@@ -1,0 +1,50 @@
+[
+  {
+    "stage": "Initial 4-Lepton",
+    "signalYield": 15360,
+    "backgroundYield": 39640,
+    "efficiency": 1.0,
+    "sbRatio": 0.387,
+    "description": "Events with >= 4 reconstructed leptons"
+  },
+  {
+    "stage": "Trigger & pT Thresholds",
+    "signalYield": 14200,
+    "backgroundYield": 28500,
+    "efficiency": 0.924,
+    "sbRatio": 0.498,
+    "description": "pT > (20, 10, 7, 5) GeV"
+  },
+  {
+    "stage": "Particle Flow Isolation",
+    "signalYield": 12500,
+    "backgroundYield": 14200,
+    "efficiency": 0.814,
+    "sbRatio": 0.88,
+    "description": "I_rel < 0.40 on all 4 leptons"
+  },
+  {
+    "stage": "Vertex Impact Parameter",
+    "signalYield": 11200,
+    "backgroundYield": 8500,
+    "efficiency": 0.729,
+    "sbRatio": 1.318,
+    "description": "SIP_3D < 4.0 on all 4 leptons"
+  },
+  {
+    "stage": "Z1 & Z2 Invariant Mass",
+    "signalYield": 9850,
+    "backgroundYield": 3450,
+    "efficiency": 0.641,
+    "sbRatio": 2.855,
+    "description": "40 <= mZ1 <= 120, 12 <= mZ2 <= 120 GeV"
+  },
+  {
+    "stage": "Signal Region Window",
+    "signalYield": 8980,
+    "backgroundYield": 1850,
+    "efficiency": 0.584,
+    "sbRatio": 4.854,
+    "description": "118 <= m4l <= 130 GeV"
+  }
+]

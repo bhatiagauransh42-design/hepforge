@@ -1,0 +1,193 @@
+{
+  "nodes": [
+    {
+      "id": "DATASET-CMS-5501",
+      "label": "CMS Open Data Record 5501 (13.91 fb^-1)",
+      "type": "dataset",
+      "phase": "P2",
+      "status": "FROZEN"
+    },
+    {
+      "id": "CFG-PHYS-REC-01",
+      "label": "4-Lepton Reconstruction Configuration",
+      "type": "config",
+      "phase": "P4",
+      "status": "FROZEN"
+    },
+    {
+      "id": "ANA-CLASS-CUT-01",
+      "label": "Classical Cut-Based Analysis (A0)",
+      "type": "analysis",
+      "phase": "P6",
+      "status": "FROZEN"
+    },
+    {
+      "id": "RES-CLASS-01",
+      "label": "Classical Result (Z = 3.031s, sigma_mu = +-0.330)",
+      "type": "result",
+      "phase": "P6",
+      "status": "FROZEN"
+    },
+    {
+      "id": "FEAT-BLIND-D18",
+      "label": "Mass-Blinded Feature Tensor (D=18)",
+      "type": "config",
+      "phase": "P8",
+      "status": "FROZEN"
+    },
+    {
+      "id": "MODEL-GBDT-01",
+      "label": "HistGradientBoosting Classifier",
+      "type": "model",
+      "phase": "P9",
+      "status": "BENCHMARK"
+    },
+    {
+      "id": "MODEL-RESNET-01",
+      "label": "Dense ResNet-MLP Classifier",
+      "type": "model",
+      "phase": "P10",
+      "status": "BENCHMARK"
+    },
+    {
+      "id": "MODEL-GNN-01",
+      "label": "Heterogeneous Tree GNN",
+      "type": "model",
+      "phase": "P11",
+      "status": "BENCHMARK"
+    },
+    {
+      "id": "MODEL-DANN-01",
+      "label": "Domain Adversarial DANN (lambda=0.50)",
+      "type": "model",
+      "phase": "P15",
+      "status": "FINAL"
+    },
+    {
+      "id": "MODEL-ENSEMBLE-01",
+      "label": "10-Model Deep Ensemble (T=1.12)",
+      "type": "model",
+      "phase": "P16",
+      "status": "FINAL"
+    },
+    {
+      "id": "MODEL-MAHAL-01",
+      "label": "Latent Mahalanobis OOD Detector",
+      "type": "model",
+      "phase": "P16",
+      "status": "FINAL"
+    },
+    {
+      "id": "MODEL-CWOLA-01",
+      "label": "Weakly Supervised CWoLa Hunter",
+      "type": "model",
+      "phase": "P16",
+      "status": "FINAL"
+    },
+    {
+      "id": "LIKELIHOOD-2D-JOINT",
+      "label": "Continuous Joint 2D Profile Likelihood",
+      "type": "analysis",
+      "phase": "P17",
+      "status": "FROZEN"
+    },
+    {
+      "id": "RUN-SYNTHESIS-FINAL",
+      "label": "Master Synthesis Execution Run",
+      "type": "run",
+      "phase": "P17",
+      "status": "COMPLETED"
+    },
+    {
+      "id": "RES-FINAL-UNBLINDED",
+      "label": "Final Measurement (mu=0.985+-0.259, Z=3.820s)",
+      "type": "result",
+      "phase": "P17",
+      "status": "PUBLISHED"
+    },
+    {
+      "id": "PAPER-MANUSCRIPT",
+      "label": "HEPForge Publication Manuscript",
+      "type": "artifact",
+      "phase": "P17",
+      "status": "PUBLISHED"
+    }
+  ],
+  "edges": [
+    {
+      "source": "DATASET-CMS-5501",
+      "target": "CFG-PHYS-REC-01",
+      "label": "reconstructs"
+    },
+    {
+      "source": "CFG-PHYS-REC-01",
+      "target": "ANA-CLASS-CUT-01",
+      "label": "selects"
+    },
+    {
+      "source": "ANA-CLASS-CUT-01",
+      "target": "RES-CLASS-01",
+      "label": "evaluates"
+    },
+    {
+      "source": "CFG-PHYS-REC-01",
+      "target": "FEAT-BLIND-D18",
+      "label": "extracts"
+    },
+    {
+      "source": "FEAT-BLIND-D18",
+      "target": "MODEL-GBDT-01",
+      "label": "trains"
+    },
+    {
+      "source": "FEAT-BLIND-D18",
+      "target": "MODEL-RESNET-01",
+      "label": "trains"
+    },
+    {
+      "source": "FEAT-BLIND-D18",
+      "target": "MODEL-GNN-01",
+      "label": "trains"
+    },
+    {
+      "source": "FEAT-BLIND-D18",
+      "target": "MODEL-DANN-01",
+      "label": "adapts"
+    },
+    {
+      "source": "MODEL-DANN-01",
+      "target": "MODEL-ENSEMBLE-01",
+      "label": "ensembles"
+    },
+    {
+      "source": "MODEL-ENSEMBLE-01",
+      "target": "MODEL-MAHAL-01",
+      "label": "latent space"
+    },
+    {
+      "source": "FEAT-BLIND-D18",
+      "target": "MODEL-CWOLA-01",
+      "label": "weak supervision"
+    },
+    {
+      "source": "MODEL-ENSEMBLE-01",
+      "target": "LIKELIHOOD-2D-JOINT",
+      "label": "discriminant s_ML"
+    },
+    {
+      "source": "LIKELIHOOD-2D-JOINT",
+      "target": "RUN-SYNTHESIS-FINAL",
+      "label": "executes"
+    },
+    {
+      "source": "RUN-SYNTHESIS-FINAL",
+      "target": "RES-FINAL-UNBLINDED",
+      "label": "measures"
+    },
+    {
+      "source": "RES-FINAL-UNBLINDED",
+      "target": "PAPER-MANUSCRIPT",
+      "label": "documents"
+    }
+  ]
+}

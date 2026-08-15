@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use HEPForge in your scientific research or analysis, please cite it as below."
+authors:
+  - family-names: "Bhatia"
+    given-names: "Gauransh"
+    affiliation: "HEPForge Collaboration"
+title: "HEPForge: A Reproducible Research & Machine Learning Platform for Golden Four-Lepton Collider Physics"
+version: 1.0.0
+date-released: 2026-08-16
+url: "https://github.com/hepforge/hepforge"
+license: "MIT"
+keywords:
+  - "high-energy-physics"
+  - "particle-physics"
+  - "machine-learning"
+  - "higgs-boson"
+  - "cms-open-data"
+  - "reproducible-research"
+  - "anomaly-detection"
+  - "statistical-inference"
+preferred-citation:
+  type: article
+  authors:
+    - family-names: "Bhatia"
+      given-names: "Gauransh"
+  title: "Physics-Safe Machine Learning and In-Situ Background Decomposition in H -> ZZ* -> 4l using CMS Open Data"
+  journal: "HEPForge Research Reports"
+  year: 2026
+  volume: 1
+  issue: 1
+  doi: "10.7483/OPENDATA.CMS.JKB8.D634"

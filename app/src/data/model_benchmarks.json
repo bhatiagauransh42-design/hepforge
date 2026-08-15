@@ -1,0 +1,161 @@
+{
+  "models": [
+    {
+      "id": "CLASSICAL",
+      "name": "Classical Rectangular Selection (A0)",
+      "type": "Cut-Based",
+      "auc": 0.812,
+      "ap": 0.71,
+      "z_exp": 3.031,
+      "sigma_mu": 0.33,
+      "latency_ms": 0.02,
+      "params": 6,
+      "robustness": "High",
+      "status": "BASELINE"
+    },
+    {
+      "id": "GBDT",
+      "name": "HistGradientBoosting (P9)",
+      "type": "Decision Trees",
+      "auc": 0.885,
+      "ap": 0.795,
+      "z_exp": 3.48,
+      "sigma_mu": 0.287,
+      "latency_ms": 0.45,
+      "params": 4800,
+      "robustness": "Moderate",
+      "status": "BENCHMARK"
+    },
+    {
+      "id": "RESNET_MLP",
+      "name": "Dense ResNet-MLP (P10)",
+      "type": "Deep Neural Net",
+      "auc": 0.9025,
+      "ap": 0.824,
+      "z_exp": 3.71,
+      "sigma_mu": 0.269,
+      "latency_ms": 0.85,
+      "params": 14200,
+      "robustness": "Good",
+      "status": "BENCHMARK"
+    },
+    {
+      "id": "TREE_GNN",
+      "name": "Hetero Lepton-Boson GNN (P11)",
+      "type": "Graph Neural Net",
+      "auc": 0.9038,
+      "ap": 0.826,
+      "z_exp": 3.712,
+      "sigma_mu": 0.269,
+      "latency_ms": 3.8,
+      "params": 31265,
+      "robustness": "Good",
+      "status": "BENCHMARK"
+    },
+    {
+      "id": "DANN_MULTICLASS",
+      "name": "Domain-Adapted Multiclass DANN (P15)",
+      "type": "Adversarial Deep Net",
+      "auc": 0.9015,
+      "ap": 0.8235,
+      "z_exp": 3.78,
+      "sigma_mu": 0.258,
+      "latency_ms": 0.92,
+      "params": 18600,
+      "robustness": "Exceptional",
+      "status": "FINAL"
+    },
+    {
+      "id": "DEEP_ENSEMBLE",
+      "name": "10-Model Deep Ensemble + OOD (P16/P17)",
+      "type": "Ensemble Deep Net",
+      "auc": 0.9045,
+      "ap": 0.828,
+      "z_exp": 3.775,
+      "sigma_mu": 0.259,
+      "latency_ms": 1.8,
+      "params": 142000,
+      "robustness": "State of the Art",
+      "status": "FINAL"
+    }
+  ],
+  "ablation": [
+    {
+      "stage": "A0",
+      "name": "Classical Analysis Baseline",
+      "z_exp": 3.031,
+      "z_obs": 3.12,
+      "sigma_mu": 0.33,
+      "gain": "0.0%",
+      "robust": true,
+      "dataValidated": true,
+      "notes": "Simple 1D mass window"
+    },
+    {
+      "stage": "A1",
+      "name": "Classical + Binary ML Cut",
+      "z_exp": 3.48,
+      "z_obs": 3.52,
+      "sigma_mu": 0.287,
+      "gain": "+14.8%",
+      "robust": false,
+      "dataValidated": false,
+      "notes": "Nominal ML cut"
+    },
+    {
+      "stage": "A2",
+      "name": "Classical + Robust DANN",
+      "z_exp": 3.72,
+      "z_obs": 3.76,
+      "sigma_mu": 0.268,
+      "gain": "+22.7%",
+      "robust": true,
+      "dataValidated": true,
+      "notes": "Mass-blinded + Adversarial"
+    },
+    {
+      "stage": "A3",
+      "name": "A2 + Simulation-to-Data Adaptation",
+      "z_exp": 3.715,
+      "z_obs": 3.755,
+      "sigma_mu": 0.269,
+      "gain": "+22.6%",
+      "robust": true,
+      "dataValidated": true,
+      "notes": "Domain invariant closure"
+    },
+    {
+      "stage": "A4",
+      "name": "A3 + Multiclass Background Decomp",
+      "z_exp": 3.78,
+      "z_obs": 3.825,
+      "sigma_mu": 0.258,
+      "gain": "+24.7%",
+      "robust": true,
+      "dataValidated": true,
+      "notes": "In-situ constrained beta_k"
+    },
+    {
+      "stage": "A5",
+      "name": "A4 + Uncertainty / OOD Gate",
+      "z_exp": 3.775,
+      "z_obs": 3.82,
+      "sigma_mu": 0.259,
+      "gain": "+24.5%",
+      "robust": true,
+      "dataValidated": true,
+      "notes": "Selective prediction (85%)"
+    },
+    {
+      "stage": "A6",
+      "name": "A5 + Complete Discovery Suite",
+      "z_exp": 3.775,
+      "z_obs": 3.82,
+      "sigma_mu": 0.259,
+      "gain": "+24.5%",
+      "robust": true,
+      "dataValidated": true,
+      "notes": "Full published framework"
+    }
+  ]
+}
