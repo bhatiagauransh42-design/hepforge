@@ -1,5 +1,6 @@
 # ⚛️ HEPForge — High Energy Physics Research & Analytics Platform
 
+[![Live Production](https://img.shields.io/badge/Production%20Website-app--two--sigma--88.vercel.app-brightgreen.svg?logo=vercel)](https://app-two-sigma-88.vercel.app)
 [![Repository](https://img.shields.io/badge/GitHub-bhatiagauransh42--design%2Fhepforge-blue.svg?logo=github)](https://github.com/bhatiagauransh42-design/hepforge)
 [![Release: v1.0.0](https://img.shields.io/badge/Release-v1.0.0-success.svg)](https://github.com/bhatiagauransh42-design/hepforge/releases/tag/v1.0.0)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%20%7C%203.11%20%7C%203.12%20%7C%203.13-blue.svg)](https://www.python.org/)
@@ -13,6 +14,7 @@
 ---
 
 ## 🌟 Quick Links
+* 🚀 **[Live Production Website (Vercel)](https://app-two-sigma-88.vercel.app)**
 * 🔬 [Research Observatory & Live App](#-interactive-research-operating-system)
 * 📊 [Core Scientific Results](#-final-unblinded-collision-measurement)
 * 📜 [Formal 20-Section Publication Manuscript](paper/HEPForge_final_manuscript.md)
