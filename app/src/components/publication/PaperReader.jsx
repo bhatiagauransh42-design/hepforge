@@ -123,10 +123,10 @@ export default function PaperReader({ onNavigate }) {
         </div>
 
         {/* Section Content Display */}
-        <div className="card" style={{ background: 'var(--bg-secondary)', padding: '2rem' }}>
-          <div style={{ borderBottom: '1px solid var(--border-subtle)', paddingBottom: '1rem', marginBottom: '1.5rem' }}>
+        <div className="card" style={{ background: 'var(--bg-secondary)' }}>
+          <div style={{ borderBottom: '1px solid var(--border-subtle)', paddingBottom: '0.85rem', marginBottom: '1.25rem' }}>
             <span className="badge badge-green" style={{ marginBottom: '0.5rem' }}>SECTION {currentSection.title.split('.')[0]}</span>
-            <h2 style={{ fontSize: '1.5rem' }}>{currentSection.title}</h2>
+            <h2 style={{ fontSize: '1.35rem' }}>{currentSection.title}</h2>
           </div>
 
           <div style={{

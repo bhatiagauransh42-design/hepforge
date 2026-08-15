@@ -99,7 +99,7 @@ export default function CovarianceViewer({ onNavigate }) {
       {/* Main Grid: Heatmap + Cell Inspector */}
       <div className="grid-responsive-2-1">
         {/* Heatmap Grid */}
-        <div className="card" style={{ overflowX: 'auto' }}>
+        <div className="card table-responsive-container">
           <h2 style={{ fontSize: '1.1rem', marginBottom: '1rem', display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
             <Grid size={18} color="var(--accent-blue)" />
             <span>{matrixMode === 'correlation' ? 'Correlation Matrix (ρ_ij)' : 'Covariance Matrix (V_ij)'} ({covarianceVariables.length} × {covarianceVariables.length})</span>

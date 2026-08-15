@@ -556,6 +556,13 @@ input[type="range"]::-moz-range-thumb {
   font-weight: 700;
 }
 
+.mobile-menu-toggle {
+  display: none;
+}
+.sidebar-close-btn {
+  display: none;
+}
+
 /* Responsive Breakpoints & Android Viewport Rules */
 @media (max-width: 1100px) {
   .grid-4 { grid-template-columns: repeat(2, 1fr); }
@@ -564,7 +571,14 @@ input[type="range"]::-moz-range-thumb {
 }
 
 @media (max-width: 768px) {
+  .mobile-menu-toggle {
+    display: inline-flex;
+  }
+  .sidebar-close-btn {
+    display: inline-flex;
+  }
   .sidebar {
+    width: min(300px, 84vw);
     transform: translateX(-100%);
     box-shadow: var(--shadow-lg);
   }
@@ -574,7 +588,7 @@ input[type="range"]::-moz-range-thumb {
   .main-content {
     margin-left: 0;
     width: 100%;
-    padding-bottom: calc(var(--mobile-nav-height) + 1.25rem);
+    padding-bottom: calc(var(--mobile-nav-height) + 1.5rem);
   }
   .mobile-bottom-nav {
     display: flex;

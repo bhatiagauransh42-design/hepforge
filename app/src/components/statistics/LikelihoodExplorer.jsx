@@ -178,32 +178,34 @@ export default function LikelihoodExplorer({ onNavigate }) {
         {/* Nuisance Parameter Impact Tornado Table */}
         <div className="card" style={{ background: 'var(--bg-secondary)' }}>
           <h3 style={{ fontSize: '1.1rem', marginBottom: '0.75rem' }}>Systematic Nuisance Impacts on μ̂</h3>
-          <table className="scientific-table" style={{ fontSize: '0.8rem' }}>
-            <thead>
-              <tr>
-                <th>Nuisance Source</th>
-                <th>Type</th>
-                <th>Post-Fit Constraint</th>
-                <th>Impact Δμ̂</th>
-              </tr>
-            </thead>
-            <tbody>
-              {nuisances.map((n) => (
-                <tr key={n.name}>
-                  <td style={{ fontWeight: 600 }}>{n.name}</td>
-                  <td>
-                    <span className="badge" style={{ fontSize: '0.65rem', background: 'var(--bg-tertiary)' }}>
-                      {n.type}
-                    </span>
-                  </td>
-                  <td style={{ fontFamily: 'var(--font-mono)' }}>{n.postfit}</td>
-                  <td style={{ fontFamily: 'var(--font-mono)', color: n.impact > 0.1 ? '#4ade80' : 'var(--text-primary)', fontWeight: 700 }}>
-                    ± {n.impact}
-                  </td>
+          <div className="table-responsive-container">
+            <table className="scientific-table" style={{ fontSize: '0.8rem' }}>
+              <thead>
+                <tr>
+                  <th>Nuisance Source</th>
+                  <th>Type</th>
+                  <th>Post-Fit Constraint</th>
+                  <th>Impact Δμ̂</th>
                 </tr>
-              ))}
-            </tbody>
-          </table>
+              </thead>
+              <tbody>
+                {nuisances.map((n) => (
+                  <tr key={n.name}>
+                    <td style={{ fontWeight: 600 }}>{n.name}</td>
+                    <td>
+                      <span className="badge" style={{ fontSize: '0.65rem', background: 'var(--bg-tertiary)' }}>
+                        {n.type}
+                      </span>
+                    </td>
+                    <td style={{ fontFamily: 'var(--font-mono)' }}>{n.postfit}</td>
+                    <td style={{ fontFamily: 'var(--font-mono)', color: n.impact > 0.1 ? '#4ade80' : 'var(--text-primary)', fontWeight: 700 }}>
+                      ± {n.impact}
+                    </td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
         </div>
       </div>
     </div>

@@ -213,9 +213,11 @@ export default function App() {
           </div>
 
           <button
+            type="button"
             onClick={() => setIsMobileSidebarOpen(false)}
-            className="btn btn-outline"
+            className="btn btn-outline sidebar-close-btn"
             style={{ padding: '0.35rem', minHeight: '36px' }}
+            aria-label="Close sidebar drawer"
           >
             <X size={18} />
           </button>
@@ -303,10 +305,12 @@ export default function App() {
         <header className="header">
           <div style={{ display: 'flex', alignItems: 'center', gap: '0.65rem' }}>
             <button
+              type="button"
               onClick={() => setIsMobileSidebarOpen(prev => !prev)}
-              className="btn btn-outline"
+              className="btn btn-outline mobile-menu-toggle"
               style={{ padding: '0.4rem', minHeight: '36px' }}
               title="Toggle Menu"
+              aria-label="Toggle navigation drawer"
             >
               <Menu size={18} />
             </button>
