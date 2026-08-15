@@ -101,7 +101,7 @@ export default function ResearchObservatory({ onNavigate }) {
           <span>Scientific Workspaces</span>
         </h2>
         <div className="grid-3">
-          <div className="card" style={{ cursor: 'pointer' }} onClick={() => onNavigate('event-display')}>
+          <div className="card card-interactive" onClick={() => onNavigate('event-display')}>
             <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '0.75rem' }}>
               <div className="badge badge-blue">PHYSICS ENGINE</div>
               <ArrowUpRight size={18} color="var(--text-muted)" />
@@ -112,7 +112,7 @@ export default function ResearchObservatory({ onNavigate }) {
             </p>
           </div>
 
-          <div className="card" style={{ cursor: 'pointer' }} onClick={() => onNavigate('model-lab')}>
+          <div className="card card-interactive" onClick={() => onNavigate('model-lab')}>
             <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '0.75rem' }}>
               <div className="badge badge-purple">ML WORKBENCH</div>
               <ArrowUpRight size={18} color="var(--text-muted)" />
@@ -123,7 +123,7 @@ export default function ResearchObservatory({ onNavigate }) {
             </p>
           </div>
 
-          <div className="card" style={{ cursor: 'pointer' }} onClick={() => onNavigate('provenance')}>
+          <div className="card card-interactive" onClick={() => onNavigate('provenance')}>
             <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '0.75rem' }}>
               <div className="badge badge-green">TRACEABILITY</div>
               <ArrowUpRight size={18} color="var(--text-muted)" />
@@ -138,7 +138,7 @@ export default function ResearchObservatory({ onNavigate }) {
 
       {/* 17 Phases Interactive Roadmap */}
       <div className="card">
-        <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '1.5rem' }}>
+        <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '1.5rem', flexWrap: 'wrap', gap: '0.75rem' }}>
           <div>
             <h2 style={{ fontSize: '1.25rem', marginBottom: '0.25rem' }}>Project Roadmap & Phase Ledger</h2>
             <p style={{ fontSize: '0.85rem', color: 'var(--text-secondary)' }}>
@@ -155,14 +155,17 @@ export default function ResearchObservatory({ onNavigate }) {
           {phases.map((p) => (
             <div
               key={p.phase}
+              className="card-interactive"
               style={{
                 display: 'flex',
                 alignItems: 'center',
                 justifyContent: 'space-between',
-                padding: '1rem 1.25rem',
+                padding: '0.85rem 1rem',
                 background: 'var(--bg-secondary)',
                 borderRadius: 'var(--radius-sm)',
                 border: '1px solid var(--border-subtle)',
+                flexWrap: 'wrap',
+                gap: '0.75rem',
                 transition: 'all 0.15s ease'
               }}
               onMouseEnter={(e) => {
@@ -174,35 +177,36 @@ export default function ResearchObservatory({ onNavigate }) {
                 e.currentTarget.style.background = 'var(--bg-secondary)';
               }}
             >
-              <div style={{ display: 'flex', alignItems: 'center', gap: '1.25rem' }}>
+              <div style={{ display: 'flex', alignItems: 'center', gap: '0.85rem', flex: 1, minWidth: '240px' }}>
                 <div style={{
-                  width: '36px',
-                  height: '36px',
+                  width: '32px',
+                  height: '32px',
                   borderRadius: '50%',
-                  background: 'rgba(40, 167, 69, 0.15)',
-                  color: '#4ade80',
+                  background: 'var(--accent-green-subtle)',
+                  color: '#34d399',
                   display: 'flex',
                   alignItems: 'center',
                   justifyContent: 'center',
                   fontWeight: 700,
-                  fontSize: '0.9rem',
-                  fontFamily: 'var(--font-mono)'
+                  fontSize: '0.85rem',
+                  fontFamily: 'var(--font-mono)',
+                  flexShrink: 0
                 }}>
                   {p.phase}
                 </div>
                 <div>
-                  <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
-                    <span style={{ fontWeight: 600, fontSize: '0.95rem' }}>Phase {p.phase}: {p.name}</span>
-                    <span className="badge badge-green" style={{ fontSize: '0.65rem' }}>{p.tag}</span>
+                  <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', flexWrap: 'wrap' }}>
+                    <span style={{ fontWeight: 600, fontSize: '0.9rem' }}>Phase {p.phase}: {p.name}</span>
+                    <span className="badge badge-green" style={{ fontSize: '0.62rem' }}>{p.tag}</span>
                   </div>
-                  <div style={{ fontSize: '0.8rem', color: 'var(--text-secondary)', marginTop: '0.2rem' }}>
+                  <div style={{ fontSize: '0.78rem', color: 'var(--text-secondary)', marginTop: '0.15rem' }}>
                     {p.summary}
                   </div>
                 </div>
               </div>
 
-              <div style={{ display: 'flex', alignItems: 'center', gap: '1.5rem' }}>
-                <span className="badge badge-purple" style={{ fontSize: '0.75rem' }}>
+              <div style={{ display: 'flex', alignItems: 'center', gap: '1rem', marginLeft: 'auto' }}>
+                <span className="badge badge-purple" style={{ fontSize: '0.72rem' }}>
                   {p.keyMetric}
                 </span>
                 <ChevronRight size={16} color="var(--text-muted)" />

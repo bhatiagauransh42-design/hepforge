@@ -84,7 +84,9 @@ export default function CommandPalette({ isOpen, onClose, onSelectView, toggleTh
         display: 'flex',
         alignItems: 'flex-start',
         justifyContent: 'center',
-        paddingTop: '12vh'
+        paddingTop: 'min(10vh, 60px)',
+        paddingLeft: '1rem',
+        paddingRight: '1rem'
       }}
       onClick={() => onClose(false)}
     >

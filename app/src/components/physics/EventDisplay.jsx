@@ -385,32 +385,34 @@ export default function EventDisplay({ onNavigate }) {
           {/* Reconstructed Leptons Table */}
           <div className="card">
             <h3 style={{ fontSize: '1rem', marginBottom: '0.75rem' }}>Reconstructed Lepton Four-Vectors</h3>
-            <table className="scientific-table" style={{ fontSize: '0.8rem' }}>
-              <thead>
-                <tr>
-                  <th>Lepton</th>
-                  <th>pT (GeV)</th>
-                  <th>η</th>
-                  <th>φ (rad)</th>
-                  <th>I_rel</th>
-                  <th>SIP_3D</th>
-                </tr>
-              </thead>
-              <tbody>
-                {currentEvent.leptons.map((lep) => (
-                  <tr key={lep.id}>
-                    <td style={{ fontWeight: 600, color: lep.flavor.includes('mu') ? '#4ade80' : '#38bdf8' }}>
-                      {lep.flavor}
-                    </td>
-                    <td>{lep.pt}</td>
-                    <td>{lep.eta}</td>
-                    <td>{lep.phi}</td>
-                    <td>{lep.iso}</td>
-                    <td>{lep.sip} σ</td>
+            <div className="table-responsive-container">
+              <table className="scientific-table" style={{ fontSize: '0.8rem' }}>
+                <thead>
+                  <tr>
+                    <th>Lepton</th>
+                    <th>pT (GeV)</th>
+                    <th>η</th>
+                    <th>φ (rad)</th>
+                    <th>I_rel</th>
+                    <th>SIP_3D</th>
                   </tr>
-                ))}
-              </tbody>
-            </table>
+                </thead>
+                <tbody>
+                  {currentEvent.leptons.map((lep) => (
+                    <tr key={lep.id}>
+                      <td style={{ fontWeight: 600, color: lep.flavor.includes('mu') ? '#4ade80' : '#38bdf8' }}>
+                        {lep.flavor}
+                      </td>
+                      <td>{lep.pt}</td>
+                      <td>{lep.eta}</td>
+                      <td>{lep.phi}</td>
+                      <td>{lep.iso}</td>
+                      <td>{lep.sip} σ</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
           </div>
 
           {/* 5D Angular Decay Tensors */}

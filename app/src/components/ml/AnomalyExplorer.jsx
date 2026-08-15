@@ -72,52 +72,54 @@ export default function AnomalyExplorer() {
           Resolving discovery blind spots across different hypothetical physics scenarios.
         </p>
 
-        <table className="scientific-table">
-          <thead>
-            <tr>
-              <th>Physics Scenario</th>
-              <th>Supervised DANN</th>
-              <th>Latent OOD</th>
-              <th>Deep Autoencoder</th>
-              <th>CWoLa Weak Supervision</th>
-              <th>Combined Suite</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td style={{ fontWeight: 600 }}>Known Standard Model Higgs (125 GeV)</td>
-              <td style={{ color: '#4ade80', fontWeight: 700 }}>0.99 (Optimal)</td>
-              <td>0.45 (Blind)</td>
-              <td>0.55 (Mild)</td>
-              <td style={{ color: '#4ade80' }}>0.88 (High)</td>
-              <td style={{ color: '#4ade80', fontWeight: 700 }}>0.99</td>
-            </tr>
-            <tr>
-              <td style={{ fontWeight: 600 }}>Shifted Scalar Resonance (135 GeV)</td>
-              <td>0.65</td>
-              <td>0.62</td>
-              <td>0.72</td>
-              <td style={{ color: '#4ade80', fontWeight: 700 }}>0.84 (Superior)</td>
-              <td style={{ color: '#4ade80', fontWeight: 700 }}>0.88</td>
-            </tr>
-            <tr>
-              <td style={{ fontWeight: 600 }}>Exotic Heavy Resonance (250 GeV)</td>
-              <td style={{ color: 'var(--accent-red)' }}>0.32 (Blind Spot)</td>
-              <td style={{ color: '#38bdf8', fontWeight: 700 }}>0.94 (Optimal)</td>
-              <td style={{ color: '#c084fc', fontWeight: 700 }}>0.91 (High)</td>
-              <td>0.78</td>
-              <td style={{ color: '#4ade80', fontWeight: 700 }}>0.95</td>
-            </tr>
-            <tr>
-              <td style={{ fontWeight: 600 }}>Detector Noise / Sparks / Artifacts</td>
-              <td>0.40</td>
-              <td style={{ color: '#4ade80', fontWeight: 700 }}>1.00 (Perfect)</td>
-              <td style={{ color: '#4ade80', fontWeight: 700 }}>0.98 (Perfect)</td>
-              <td>0.30</td>
-              <td style={{ color: '#4ade80', fontWeight: 700 }}>1.00</td>
-            </tr>
-          </tbody>
-        </table>
+        <div className="table-responsive-container">
+          <table className="scientific-table">
+            <thead>
+              <tr>
+                <th>Physics Scenario</th>
+                <th>Supervised DANN</th>
+                <th>Latent OOD</th>
+                <th>Deep Autoencoder</th>
+                <th>CWoLa Weak Supervision</th>
+                <th>Combined Suite</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td style={{ fontWeight: 600 }}>Known Standard Model Higgs (125 GeV)</td>
+                <td style={{ color: '#34d399', fontWeight: 700 }}>0.99 (Optimal)</td>
+                <td>0.45 (Blind)</td>
+                <td>0.55 (Mild)</td>
+                <td style={{ color: '#34d399' }}>0.88 (High)</td>
+                <td style={{ color: '#34d399', fontWeight: 700 }}>0.99</td>
+              </tr>
+              <tr>
+                <td style={{ fontWeight: 600 }}>Shifted Scalar Resonance (135 GeV)</td>
+                <td>0.65</td>
+                <td>0.62</td>
+                <td>0.72</td>
+                <td style={{ color: '#34d399', fontWeight: 700 }}>0.84 (Superior)</td>
+                <td style={{ color: '#34d399', fontWeight: 700 }}>0.88</td>
+              </tr>
+              <tr>
+                <td style={{ fontWeight: 600 }}>Exotic Heavy Resonance (250 GeV)</td>
+                <td style={{ color: 'var(--accent-red)' }}>0.32 (Blind Spot)</td>
+                <td style={{ color: '#38bdf8', fontWeight: 700 }}>0.94 (Optimal)</td>
+                <td style={{ color: '#a78bfa', fontWeight: 700 }}>0.91 (High)</td>
+                <td>0.78</td>
+                <td style={{ color: '#34d399', fontWeight: 700 }}>0.95</td>
+              </tr>
+              <tr>
+                <td style={{ fontWeight: 600 }}>Detector Noise / Sparks / Artifacts</td>
+                <td>0.40</td>
+                <td style={{ color: '#34d399', fontWeight: 700 }}>1.00 (Perfect)</td>
+                <td style={{ color: '#34d399', fontWeight: 700 }}>0.98 (Perfect)</td>
+                <td>0.30</td>
+                <td style={{ color: '#34d399', fontWeight: 700 }}>1.00</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
       </div>
     </div>
   );
