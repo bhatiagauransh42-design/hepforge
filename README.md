@@ -1,6 +1,7 @@
 # ⚛️ HEPForge — High Energy Physics Research & Analytics Platform
 
-[![CI Validation](https://github.com/hepforge/hepforge/actions/workflows/ci.yml/badge.svg)](https://github.com/hepforge/hepforge/actions)
+[![Repository](https://img.shields.io/badge/GitHub-bhatiagauransh42--design%2Fhepforge-blue.svg?logo=github)](https://github.com/bhatiagauransh42-design/hepforge)
+[![Release: v1.0.0](https://img.shields.io/badge/Release-v1.0.0-success.svg)](https://github.com/bhatiagauransh42-design/hepforge/releases/tag/v1.0.0)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%20%7C%203.11%20%7C%203.12%20%7C%203.13-blue.svg)](https://www.python.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![CERN Open Data DOI](https://img.shields.io/badge/DOI-10.7483%2FOPENDATA.CMS.JKB8.D634-green.svg)](https://doi.org/10.7483/OPENDATA.CMS.JKB8.D634)
@@ -20,6 +21,7 @@
 * 💻 [Installation & Quick Start](#-quick-start--local-reproduction)
 * 📖 [Full 60-Section Final Scientific Synthesis](docs/research/PHASE_17_FINAL_REPORT.md)
 * 🔍 [QA & Functionality Audit](QA/FINAL_QA_REPORT.md)
+* 📦 [Official GitHub Release v1.0.0](https://github.com/bhatiagauransh42-design/hepforge/releases/tag/v1.0.0)
 
 ---
 
@@ -126,7 +128,7 @@ The web workstation is built with **React + Vite** and Vanilla CSS design tokens
 ### 1. Python Pipeline & Automated Test Suite
 ```bash
 # Clone the repository
-git clone https://github.com/hepforge/hepforge.git
+git clone https://github.com/bhatiagauransh42-design/hepforge.git
 cd hepforge
 
 # Create and activate virtual environment
@@ -181,7 +183,7 @@ If you use HEPForge or its methodologies in your academic research, please cite:
   volume    = {1},
   number    = {1},
   doi       = {10.7483/OPENDATA.CMS.JKB8.D634},
-  url       = {https://github.com/hepforge/hepforge}
+  url       = {https://github.com/bhatiagauransh42-design/hepforge}
 }
 ```
 
